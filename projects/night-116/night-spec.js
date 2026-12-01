@@ -448,7 +448,7 @@ window.NIGHT_SPEC = {
   "layout": "end",
   "chapter": "06",
   "name": "收尾",
-  "kicker": "李安 · 夜读",
+  "kicker": "梓健 · 夜读",
   "title": [
    "满目疮痍之后",
    "再重新出发"

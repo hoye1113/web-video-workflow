@@ -1,4 +1,4 @@
-# 夜读 · 追问背后（night-trust-116）
+# 梓健米白色项目（zijian-cream）
 
 用 `E:\音频素材\116.mp4` 的原音频做的 **米白 4:3 横屏**心理图解。
 
@@ -11,7 +11,7 @@
 | 音频 | 用户原声，未改语速；约 -16.1 LUFS |
 | 风格 | `night-insight` 米白 4:3 变体 |
 | 成片 | `out/night-116-43-无字幕.mp4` |
-| 交付 | `E:\video-factory\night-116\` |
+| 交付 | `E:\video-factory\zijian-cream\` |
 
 ## 结构
 

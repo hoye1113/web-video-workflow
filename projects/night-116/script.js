@@ -3,8 +3,8 @@
   const META = {
     style: "night-insight",
     cream: true,
-    title: "夜读 · 追问背后",
-    name: "night-116",
+    title: "梓健 · 追问背后",
+    name: "zijian-cream",
     gap: 0,
     voice: { speaker: 'audio', provider: 'audio' },
     extras: ["engine/styles/night-insight/kit.js"],
