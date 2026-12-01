@@ -1,0 +1,26 @@
+{
+  "name": "墨读",
+  "latin": "INK READ",
+  "slug": "ink-read",
+  "type": "personal editorial template",
+  "themes": ["paper", "night"],
+  "fonts": {
+    "display": "Zhuque Fangsong",
+    "body": "LXGW WenKai",
+    "mono": "JetBrains Mono",
+    "latin": "Georgia"
+  },
+  "signature": [
+    "vertical title column",
+    "cinnabar seal",
+    "book margins + folio",
+    "window / moon line art",
+    "paper and ink dual skin",
+    "theme-aware live subtitles"
+  ],
+  "demo": "ink-read-demo",
+  "duration_sec": 18.8,
+  "pages": 5,
+  "created": "2026-12-01",
+  "notes": "Original style derived from 2026 Chinese social-video patterns; not a copy of any platform template."
+}

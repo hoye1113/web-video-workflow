@@ -30,4 +30,4 @@ node engine/tools/render.mjs --fps 30 --workers 6 --name noir-1112
 - `cue-audio-map.json` 记录每条 cue 在原音频里的起点；`voice_from_map.py` 按“本条起点 → 下一条起点”切音频，所以整条片的音轨就是原音频的时间轴，不插静音。
 - 转写来源：`experiments/transcribe/1112.json`（faster-whisper small）。`make.py` 里修了明显的同音错字（如“堵定→笃定”“谦恶→煎熬”“九汉逢甘陵→久旱逢甘霖”）。
 - 这版**没有加 BGM / 音效**，保留用户原声；BGM 是下一步可选项。
-- 字体仍用系统 `SimSun` 做 proof；交付商用前建议换有授权的宋体。
+- 字体已从系统 `SimSun` 换成 **朱雀仿宋**（OFL-1.1，随风格包本地加载）；2026-12-01 重渲染了成片。

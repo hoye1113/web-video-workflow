@@ -1,0 +1,9 @@
+engine
+engine_modules
+out/
+.studio/
+
+audio/
+voice.js
+voice.cache.json
+agent-session.json

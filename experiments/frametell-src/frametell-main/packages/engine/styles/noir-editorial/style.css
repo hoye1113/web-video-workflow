@@ -1,10 +1,17 @@
 /* Noir editorial · type, grain, hairline HUD and a subtitle that is part of the layout. */
+@font-face {
+  font-family: 'Zhuque Fangsong';
+  src: url('fonts/ZhuqueFangsong-Regular.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+}
 :root {
   --ink: #E9E4D8;
   --soft: #B8BFBA;
   --muted: #7E8A87;
   --band-color: rgba(6, 10, 11, 0.97);
-  --hand: 'SimSun', 'Songti SC', 'Noto Serif SC', 'Source Han Serif SC', serif;
+  --hand: 'Zhuque Fangsong', 'Songti SC', 'Noto Serif SC', serif;
   --sans: 'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', sans-serif;
   --latin: 'Georgia', 'Times New Roman', serif;
   --mono: 'JetBrains Mono', 'SF Mono', 'Cascadia Mono', monospace;

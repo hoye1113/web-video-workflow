@@ -1,5 +1,7 @@
 /* Noir editorial: a near-black teal ground, bone and muted gold type, hairlines and a very
  * quiet HUD. Built for type-led manifestos and chapter cards, not for photo stories. */
+window.EXTRA_FONTS = (window.EXTRA_FONTS || []).concat(['400 40px "Zhuque Fangsong"']);
+
 window.STYLE = {
   id: 'noir-editorial',
   // the line is almost a printed rule: barely any wobble, one crisp stroke

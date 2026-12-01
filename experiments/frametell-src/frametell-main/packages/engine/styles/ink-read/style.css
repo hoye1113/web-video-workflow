@@ -1,0 +1,114 @@
+/* Ink read · paper, ink, cinnabar, vertical titles, a seal instead of a logo bug. */
+@font-face {
+  font-family: 'Zhuque Fangsong';
+  src: url('fonts/ZhuqueFangsong-Regular.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+}
+
+:root {
+  --display: 'Zhuque Fangsong', 'Songti SC', 'Noto Serif SC', serif;
+  --hand: 'LXGW WenKai', 'Kaiti SC', 'KaiTi', serif;
+  --mono: 'JetBrains Mono', 'SF Mono', 'Cascadia Mono', monospace;
+  --latin: 'Georgia', 'Times New Roman', serif;
+  --ink: #1D1B17;
+  --soft: #5C564C;
+  --muted: #8C8376;
+  --band-color: rgba(244, 235, 221, 0.97);
+  --margin: rgba(29, 27, 23, 0.085);
+}
+
+html[data-theme="night"] {
+  --ink: #E9E1D3;
+  --soft: #B9B0A0;
+  --muted: #837B6D;
+  --band-color: rgba(18, 21, 19, 0.97);
+  --margin: rgba(233, 225, 211, 0.06);
+}
+
+#frame {
+  background: #F4EBDD;
+  color: var(--ink);
+  font-family: var(--hand);
+}
+
+/* two book margins, not a tech grid */
+#bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, var(--margin) 1px, transparent 1px) 120px 0 / 1px 100% no-repeat,
+    linear-gradient(90deg, var(--margin) 1px, transparent 1px) 1800px 0 / 1px 100% no-repeat;
+}
+
+#vignette {
+  background:
+    radial-gradient(ellipse 80% 74% at 50% 44%, transparent 48%, rgba(74, 55, 35, 0.12) 100%),
+    linear-gradient(to bottom, rgba(74, 55, 35, 0.05), transparent 14%, transparent 82%, rgba(74, 55, 35, 0.08));
+}
+html[data-theme="night"] #vignette {
+  background:
+    radial-gradient(ellipse 72% 66% at 50% 44%, transparent 36%, rgba(0, 0, 0, 0.55) 100%),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.25), transparent 20%, transparent 78%, rgba(0, 0, 0, 0.4));
+}
+
+.tx { letter-spacing: 0.02em; }
+.tx.display { font-family: var(--display); }
+.tx.hand { font-family: var(--hand); }
+.tx.mono { font-family: var(--mono); }
+.tx.latin {
+  font-family: var(--latin);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0.045em;
+}
+.tx.vertical {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  white-space: nowrap;
+}
+.tx .line { display: block; white-space: pre; }
+
+/* a cinnabar seal; the page's only solid block of colour */
+.seal {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--display);
+  text-align: center;
+  color: #F8F0E2;
+  background: #A94836;
+  box-shadow: inset 0 0 0 2px rgba(248, 240, 226, 0.55), inset 0 0 0 5px #A94836;
+  transform-origin: 50% 50%;
+  will-change: opacity, transform, filter;
+}
+
+/* subtitles read like a book line, not a platform caption */
+.subs { bottom: 42px; }
+.subs::before {
+  content: '';
+  display: block;
+  width: 220px;
+  height: 1px;
+  margin: 0 auto 11px;
+  background: var(--margin);
+}
+.subs span {
+  color: var(--ink);
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+  font-family: var(--hand);
+  font-weight: 400;
+  font-size: 38px;
+  letter-spacing: 0.035em;
+  text-shadow: 0 2px 16px rgba(255, 248, 235, 0.25);
+}
+html[data-theme="night"] .subs span {
+  color: #E9E1D3;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.8);
+}
