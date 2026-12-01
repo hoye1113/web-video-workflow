@@ -1,0 +1,11 @@
+{
+  "name": "通用梓健项目",
+  "template": "墨读 / INK READ",
+  "slug": "ink-read-demo",
+  "style": "ink-read",
+  "type": "generic reusable template",
+  "status": "18.8s demo / 5 pages",
+  "created": "2026-12-01",
+  "entry": "projects/ink-read-demo",
+  "notes": "Use this project as the generic 梓健 template; keep the 墨读 style pack for the visual language."
+}

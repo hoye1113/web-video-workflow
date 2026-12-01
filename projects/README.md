@@ -1,0 +1,7 @@
+# 项目索引
+
+| 项目名 | 目录 | 说明 |
+|---|---|---|
+| **通用梓健项目** | `projects/ink-read-demo/` | 墨读 / INK READ 模板；18.8s 样片，5 页，纸面 + 墨夜 |
+| 裂痕之后 | `projects/noir-1112/` | 用 `1112.mp4` 音频做的 6:17 成片；noir-editorial + 朱雀仿宋 |
+| noir-intro | `projects/noir-intro/` | 最早的四章 17.7s 风格 proof |
