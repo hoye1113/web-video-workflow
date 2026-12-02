@@ -28,15 +28,16 @@
       <div class="frame"></div><div class="grain"></div>
       <div class="chaprail">${rails}</div>
       <div class="ghostpage">${String(pageNo).padStart(2, '0')}</div>
+      ${spec.type === 'statement' || spec.type === 'end' ? '' : `<div class="bgword">${esc(spec.word || String(title[1] || '').slice(0, 2))}</div>`}
       <div class="topline"><span>${esc(spec.chapter)}</span><span>${esc(spec.id).toUpperCase()} / ${total}</span></div>
       <div class="vlabel">TRUST / REPAIR / 2026</div>
       <div class="head" id="head">
         <div class="kicker">${esc(spec.kicker)}</div>
         <h1>${titleHtml}</h1>
-        <div class="note" id="note">${esc(spec.note)}</div>
       </div>
       <div class="motif" id="motif"></div>
       <div class="labels" id="labels">${labelRows(spec.labels)}</div>
+      <div class="pullquote" id="note">${esc(spec.note)}</div>
       <div class="footline"><span>RELATIONSHIP TRUST / REPAIR</span><span>${esc(spec.chapter)}</span></div>
     `;
     const rootEl = SIG.root(P, `tr dark lay-${layout} tr-${spec.type}`, html);
@@ -51,18 +52,18 @@
     const h1 = head.querySelector('h1');
     let size;
     if (spec.type === 'statement' || spec.type === 'end') {
-      size = layout === 'c' ? 126 : layout === 'r' ? 100 : 110;
+      size = layout === 'c' ? 150 : layout === 'r' ? 120 : layout === 'b' ? 124 : 132;
     } else {
-      size = layout === 'c' ? 104 : layout === 'r' ? 82 : 92;
+      size = layout === 'c' ? 124 : layout === 'r' ? 104 : layout === 'b' ? 112 : 116;
     }
-    if (maxLen >= 11) size = Math.min(size, layout === 'c' ? 92 : 78);
-    else if (maxLen >= 9) size = Math.min(size, layout === 'c' ? 98 : 84);
+    if (maxLen >= 11) size = Math.min(size, layout === 'c' ? 104 : 94);
+    else if (maxLen >= 9) size = Math.min(size, layout === 'c' ? 114 : 102);
     h1.style.fontSize = size + 'px';
     P.tick((lt) => {
       const t = Math.max(0, lt);
       const p = eo(t / 0.62);
       head.style.clipPath = `inset(0 ${(100 - 100 * p).toFixed(2)}% 0 0)`;
-      note.style.opacity = String(0.62 * eo((t - P.c(1)) / 0.55));
+      note.style.opacity = String(0.95 * eo((t - P.c(1)) / 0.55));
       labels.forEach((el, i) => {
         const q = eo((t - P.c(2) - i * 0.12) / 0.45);
         el.style.opacity = String(q * 0.65);

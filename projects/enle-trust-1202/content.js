@@ -34,7 +34,7 @@ window.TRUST_SPEC = {
    "刺 / 真实",
    "痛 / 真实"
   ],
-  "layout": "l",
+  "layout": "b",
   "accent": "#FF4D3D",
   "accent2": "#6C9BFF"
  },
@@ -839,7 +839,7 @@ window.TRUST_SPEC = {
    "地基 / 缺失",
    "幸福 / 无根"
   ],
-  "layout": "r",
+  "layout": "b",
   "accent": "#6C9BFF",
   "accent2": "#FF6B5A"
  },

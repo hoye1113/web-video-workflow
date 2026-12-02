@@ -1,4 +1,4 @@
-# 信任碎了，怎么修（enle-trust-1202）
+﻿# 信任碎了，怎么修（enle-trust-1202）
 
 用 `E:\恩乐\12.2.mp4` 的**原音频**做的 16:9 横屏长片。原声时间轴，无 TTS。
 
@@ -12,7 +12,7 @@
 | 结构 | 43 页 / 281 条 cue / 2457 字 |
 | 背景 | **全片统一黑灰** `#0A0B0D`；章节分色（红 / 橙 / 青 / 琥珀 / 青柠 / 蓝 / 珊瑚） |
 | 版式 | 标题位置 **左 / 右 / 中** 轮换；每页章节轨、页码 ghost、网格光晕、数据标签 |
-| 成片 | `out/enle-trust-1202-dark-43-无字幕.mp4`（53.9MB） |
+| 成片 | `out/enle-trust-1202-final-43-无字幕.mp4`（53.9MB） |
 | 字幕 | `out/字幕.srt`（外部字幕，不烧录） |
 | 交付 | `E:\video-factory\enle-trust-1202\` |
 
@@ -31,9 +31,10 @@
 ```powershell
 cd projects/enle-trust-1202
 $env:VF_STAGE="1920x1080"
-node engine/tools/render.mjs --skip-subs --fps 30 --workers 4 --name enle-trust-1202-dark-43
+node engine/tools/render.mjs --skip-subs --fps 30 --workers 4 --name enle-trust-1202-final-43
 ```
 
 原声切条：`tools/audio_film7.py enle-trust-1202 experiments/transcribe/1202-enle-fixed.json experiments/transcribe/1202-enle.wav --style signal-demo --page-sec 11.5 --page-chars 60`
 
 说明：封面未做；母版不带外部字幕，需要时用 `out/字幕.srt`。
+

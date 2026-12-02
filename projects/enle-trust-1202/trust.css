@@ -166,3 +166,62 @@
 /* 让陈述页的 ghost 不依赖旧的 light/dark 选择器 */
 .tr-statement .ghostword{color:rgba(242,236,225,.06)}
 .tr-crack .ghostword,.tr-bridge .ghostword,.tr-dial .ghostword{color:rgba(242,236,225,.055)}
+
+/* ── v3：大字 / 大字报 / 文案进画面 ─────────────────────── */
+.tr .head .kicker{font-size:22px}
+.tr .topline,.tr .footline{font-size:15px}
+.tr .vlabel{font-size:14px}
+.tr .head h1{line-height:1.02}
+.tr .labels{bottom:68px;gap:56px}
+.tr .labels .row{min-width:210px;border-left:3px solid var(--red);padding-left:18px}
+.tr .labels .k{font-size:14px;letter-spacing:.18em}
+.tr .labels .v{font-size:26px;letter-spacing:.04em}
+.tr .pullquote{position:absolute;left:80px;bottom:190px;width:900px;z-index:4;
+  font-size:34px;line-height:1.55;color:rgba(242,236,225,.80);
+  border-left:3px solid var(--red);padding-left:24px}
+.tr .bgword{position:absolute;right:8px;bottom:-30px;font-size:560px;font-weight:900;line-height:.7;letter-spacing:-.10em;
+  color:var(--red);opacity:.038;z-index:0;pointer-events:none;user-select:none}
+
+.tr .motif{right:40px;top:145px;width:900px;height:800px}
+.tr.lay-l .motif{right:40px;left:auto}
+.tr.lay-r .motif{left:40px;right:auto}
+.tr.lay-r .pullquote{left:auto;right:80px;width:880px;text-align:right;border-left:0;border-right:3px solid var(--red);padding-left:0;padding-right:24px}
+.tr.lay-r .bgword{left:8px;right:auto}
+.tr.lay-c .head{top:80px;padding:22px 40px 18px;background:linear-gradient(180deg,rgba(10,11,13,.90),rgba(10,11,13,.55) 72%,transparent)}
+.tr.lay-c .motif{top:180px;width:1200px;height:820px;opacity:.62}
+.tr.lay-c .pullquote{left:50%;right:auto;transform:translateX(-50%);bottom:145px;width:1200px;text-align:center;
+  border-left:0;border-top:2px solid var(--red);padding:18px 0 0}
+.tr.lay-c .bgword{left:50%;right:auto;transform:translateX(-50%);bottom:0;opacity:.030}
+
+.tr.lay-b .head{left:80px;right:auto;top:auto;bottom:150px;width:1200px;text-align:left}
+.tr.lay-b .motif{left:50%;right:auto;top:30px;width:1200px;height:640px;transform:translateX(-50%)}
+.tr.lay-b .pullquote{left:auto;right:80px;top:70px;bottom:auto;width:760px;text-align:right;
+  border-left:0;border-top:2px solid var(--red);padding:14px 0 0}
+.tr.lay-b .bgword{right:8px;top:-20px;bottom:auto}
+.tr.lay-b .labels{bottom:68px}
+
+/* 场景文字整体放大 */
+.tr-steps .steps{top:20px;gap:30px}
+.tr-steps .step{padding:26px 28px;grid-template-columns:84px 1fr}
+.tr-steps .step b{font-size:30px}
+.tr-steps .step span{font-size:36px}
+.tr-window .row{font-size:22px;padding:24px 26px}
+.tr-window .winbar{height:42px;font-size:14px}
+.tr-window .winbig{font-size:220px;bottom:100px}
+.tr-window .winmeter{font-size:15px}
+.tr-loop .node{width:190px;font-size:28px;padding:16px 12px}
+.tr-loop .node b{font-size:13px}
+.tr-loop .center{font-size:50px}
+.tr-radar .radar{width:760px;height:760px}
+.tr-radar .tag{font-size:14px}
+.tr-mirror .panel span{font-size:40px}
+.tr-mirror .panel b{font-size:14px}
+.tr-bridge .tower b{font-size:40px}
+.tr-bridge .tower span{font-size:12px}
+.tr-bridge .midlabel{font-size:16px}
+.tr-crack .block span{font-size:28px}
+.tr-crack .block b{font-size:14px}
+.tr-dial .dial{transform:translate(-50%,-50%) scale(1.28)}
+.tr-dial .diallabel{font-size:18px}
+.tr-dial .ghostword{font-size:520px}
+.tr-statement .ghostword{font-size:600px}
