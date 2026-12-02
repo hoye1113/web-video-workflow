@@ -119,3 +119,50 @@
 .tr-window .winmeter b{color:var(--red);font-weight:700}
 .tr-window .winmeter .bar{flex:1;height:6px;background:rgba(255,255,255,.08);position:relative}
 .tr-window .winmeter .bar i{position:absolute;left:0;top:0;bottom:0;width:82%;background:var(--red)}
+
+/* ── v2：全黑灰底 + 版式轮换 + 章节色 ───────────────────── */
+.tr{background:#0A0B0D;color:#F2ECE1}
+.tr .head{left:80px;top:160px;width:1020px;text-align:left;z-index:4}
+.tr .head h1{color:#F2ECE1}
+.tr .head .kicker{color:var(--red)}
+.tr .head .note{color:rgba(242,236,225,.62);opacity:.75}
+.tr .labels .row{border-left:1px solid var(--red)}
+.tr .labels .v{color:var(--accent2)}
+.tr .labels .k{color:rgba(242,236,225,.55)}
+.tr .motif{right:60px;left:auto;z-index:2}
+.tr .bg-grid{position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:linear-gradient(rgba(242,236,225,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(242,236,225,.045) 1px,transparent 1px);
+  background-size:90px 90px;
+  mask-image:radial-gradient(ellipse 80% 75% at 50% 45%,#000 30%,transparent 100%)}
+.tr .glow{position:absolute;right:-240px;top:-300px;width:900px;height:900px;border-radius:50%;pointer-events:none;z-index:0;
+  background:radial-gradient(circle,var(--red),transparent 66%);opacity:.10}
+.tr .glow2{position:absolute;left:-300px;bottom:-300px;width:900px;height:900px;border-radius:50%;pointer-events:none;z-index:0;
+  background:radial-gradient(circle,var(--accent2),transparent 66%);opacity:.06}
+.tr .chaprail{position:absolute;left:80px;right:80px;top:96px;display:flex;gap:8px;z-index:5}
+.tr .chaprail i{flex:1;height:2px;background:rgba(242,236,225,.13)}
+.tr .chaprail i.on{background:var(--red);box-shadow:0 0 14px var(--red)}
+.tr .ghostpage{position:absolute;right:12px;bottom:-34px;font-size:430px;font-weight:900;line-height:.7;letter-spacing:-.09em;
+  color:var(--red);opacity:.045;z-index:0;pointer-events:none;user-select:none}
+.tr .topline{top:36px}
+.tr .footline{bottom:44px}
+
+.tr.lay-r .head{left:auto;right:80px;top:190px;text-align:right;width:1000px}
+.tr.lay-r .head .note{margin-left:auto}
+.tr.lay-r .motif{left:50px;right:auto}
+.tr.lay-r .labels{left:auto;right:80px;text-align:right}
+.tr.lay-r .labels .row{border-left:0;border-right:1px solid var(--red);padding-left:0;padding-right:14px;align-items:flex-end}
+.tr.lay-r .ghostpage{left:12px;right:auto}
+
+.tr.lay-c .head{left:50%;right:auto;top:95px;width:1500px;text-align:center;transform:translateX(-50%)}
+.tr.lay-c .head .note{margin:24px auto 0;max-width:1080px}
+.tr.lay-c .motif{left:50%;right:auto;top:215px;transform:translateX(-50%);opacity:.5}
+.tr.lay-c .labels{left:50%;right:auto;transform:translateX(-50%);justify-content:center}
+.tr.lay-c .ghostpage{left:12px;right:auto}
+.tr.lay-c .vlabel{left:24px}
+
+.tr.lay-l .head{left:80px;right:auto}
+.tr.lay-l .motif{right:60px;left:auto}
+
+/* 让陈述页的 ghost 不依赖旧的 light/dark 选择器 */
+.tr-statement .ghostword{color:rgba(242,236,225,.06)}
+.tr-crack .ghostword,.tr-bridge .ghostword,.tr-dial .ghostword{color:rgba(242,236,225,.055)}

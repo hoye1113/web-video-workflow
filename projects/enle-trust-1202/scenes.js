@@ -16,12 +16,18 @@
 
   T.render = (P, spec) => {
     const total = 43;
-    const isDark = spec.theme === 'dark';
+    const layout = spec.layout || 'l';
+    const chNo = parseInt(String(spec.chapter).slice(0, 2), 10) || 1;
+    const pageNo = parseInt(String(spec.id).slice(1), 10) || 1;
+    const rails = Array.from({ length: 7 }, (_, i) => `<i class="${i + 1 === chNo ? 'on' : ''}"></i>`).join('');
     const title = spec.title || ['', ''];
-    const accent = spec.accent == null ? 1 : spec.accent;
-    const titleHtml = title.map((line, i) => `<span class="${i === accent ? 'accent' : ''}">${esc(line)}</span>`).join('<br>');
+    const accentLine = spec.accentLine == null ? 1 : spec.accentLine;
+    const titleHtml = title.map((line, i) => `<span class="${i === accentLine ? 'accent' : ''}">${esc(line)}</span>`).join('<br>');
     const html = `
+      <div class="bg-grid"></div><div class="glow"></div><div class="glow2"></div>
       <div class="frame"></div><div class="grain"></div>
+      <div class="chaprail">${rails}</div>
+      <div class="ghostpage">${String(pageNo).padStart(2, '0')}</div>
       <div class="topline"><span>${esc(spec.chapter)}</span><span>${esc(spec.id).toUpperCase()} / ${total}</span></div>
       <div class="vlabel">TRUST / REPAIR / 2026</div>
       <div class="head" id="head">
@@ -33,18 +39,25 @@
       <div class="labels" id="labels">${labelRows(spec.labels)}</div>
       <div class="footline"><span>RELATIONSHIP TRUST / REPAIR</span><span>${esc(spec.chapter)}</span></div>
     `;
-    const rootEl = SIG.root(P, 'tr ' + (isDark ? 'dark ' : '') + 'tr-' + spec.type, html);
+    const rootEl = SIG.root(P, `tr dark lay-${layout} tr-${spec.type}`, html);
+    rootEl.style.setProperty('--red', spec.accent || '#FF4D3D');
+    rootEl.style.setProperty('--accent', spec.accent || '#FF4D3D');
+    rootEl.style.setProperty('--accent2', spec.accent2 || '#6C9BFF');
     const head = rootEl.querySelector('#head');
     const note = rootEl.querySelector('#note');
     const motif = rootEl.querySelector('#motif');
     const labels = rootEl.querySelectorAll('.labels .row');
     const maxLen = Math.max(...title.map((s) => String(s).length), 1);
     const h1 = head.querySelector('h1');
+    let size;
     if (spec.type === 'statement' || spec.type === 'end') {
-      h1.style.fontSize = (maxLen >= 11 ? 86 : 110) + 'px';
+      size = layout === 'c' ? 126 : layout === 'r' ? 100 : 110;
     } else {
-      h1.style.fontSize = (maxLen >= 11 ? 72 : maxLen >= 9 ? 82 : 92) + 'px';
+      size = layout === 'c' ? 104 : layout === 'r' ? 82 : 92;
     }
+    if (maxLen >= 11) size = Math.min(size, layout === 'c' ? 92 : 78);
+    else if (maxLen >= 9) size = Math.min(size, layout === 'c' ? 98 : 84);
+    h1.style.fontSize = size + 'px';
     P.tick((lt) => {
       const t = Math.max(0, lt);
       const p = eo(t / 0.62);
