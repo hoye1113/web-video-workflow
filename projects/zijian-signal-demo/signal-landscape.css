@@ -1,0 +1,150 @@
+﻿/* 16:9 landscape overrides — keeps the signal-report DNA, recomposes every scene. */
+.p01 .head{left:90px;right:900px;top:170px}
+.p01 .h99{font-size:228px}
+.p01 h1{font-size:86px;line-height:1.04}
+.p01 .h1sub{font-size:44px}
+.p01 .gridwrap{left:auto;right:120px;top:345px;bottom:auto;width:390px;height:390px}
+.p01 .counter{right:140px;top:760px;bottom:auto}
+.p01 .counter b{font-size:118px}
+.p01 .side{display:none}
+.p01 .blackdisc{left:1786px;top:721px}
+.p01 .endmark{left:1786px;top:721px}
+
+.p02 .stack{left:90px;right:900px;top:220px}
+.p02 .line{font-size:102px}
+.p02 .ticks{right:80px;top:760px;text-align:right}
+.p02 .thread path.base{stroke-width:4.5}
+
+.p03 .day7{left:80px;top:88px;font-size:228px}
+.p03 .head .txt{left:296px;top:142px;font-size:52px;line-height:1.04}
+.p03 .calclip{position:absolute;left:90px;top:380px;width:240px;height:410px;overflow:hidden}
+.p03 .cal{position:absolute;left:0;top:0;width:240px;height:auto}
+.p03 .cell{height:50px;padding:0 12px;font-size:15px}
+.p03 .cell b{font-size:24px}
+.p03 .shredder{left:80px;top:800px;width:260px;height:80px}
+.p03 .shredder::before{height:18px}
+.p03 .shredder::after{top:26px;height:38px}
+.p03 .shreds{left:100px;top:884px;width:230px;height:100px}
+.p03 .ringwrap{right:120px;top:220px;width:380px;height:380px}
+.p03 .count{right:120px;top:220px;width:380px;height:380px;font-size:214px}
+.p03 .notif{left:1610px;font-size:38px;padding:22px 34px}
+.p03 .crack path{stroke-width:3}
+
+.p04 .head{left:90px;right:900px;top:150px}
+.p04 .head h1{font-size:86px;line-height:1.04}
+.p04 .head .kicker{margin-bottom:20px}
+.p04 .beam{left:1040px;width:780px;top:650px}
+.p04 .pivot{left:1430px;top:650px}
+.p04 .pan{width:200px}
+.p04 .pan.left{left:940px;top:676px}
+.p04 .pan.right{left:1720px;top:676px}
+.p04 .hang{height:46px}
+.p04 .orb{width:150px;height:150px}
+.p04 .weight{width:140px;height:140px;font-size:58px}
+.p04 .pan .lbl{font-size:14px;margin-top:12px}
+.p04 .big2{left:90px;right:auto;bottom:66px;font-size:168px}
+.p04 .crack{display:none}
+
+.p05 .end{left:100px;right:100px;top:220px}
+.p05 .end .l1{font-size:72px}
+.p05 .end .l2{font-size:100px}
+.p05 .comment{left:100px;right:100px;bottom:238px;font-size:34px;padding-top:24px}
+.p05 .chips{left:100px;right:100px;bottom:128px}
+.p05 .chip{font-size:15px;padding:10px 16px}
+.p05 .credit{left:100px;right:100px;bottom:56px}
+.p05 .end .small{font-size:15px;margin-bottom:24px}
+
+
+/* p01 additions */
+.p01 .mark{box-shadow:inset 0 -16px 0 var(--red);padding:0 .04em}
+.p01 .ratio{position:absolute;left:90px;top:600px;width:760px}
+.p01 .ratio-bar{height:18px;background:rgba(14,13,11,.13);position:relative;overflow:hidden}
+.p01 .ratio-bar i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--red)}
+.p01 .ratio-bar b{position:absolute;right:0;top:-7px;width:7px;height:32px;background:var(--ink)}
+.p01 .ratio-labels{display:flex;justify-content:space-between;margin-top:10px;opacity:.6;font-size:14px}
+.p01 .ghost{position:absolute;right:40px;bottom:10px;font-size:380px;font-weight:900;line-height:.7;letter-spacing:-.09em;color:rgba(14,13,11,.045);z-index:0}
+.p01 .callout{position:absolute;left:846px;top:596px;width:250px;z-index:2}
+.p01 .callout span{color:var(--red);font-size:14px}
+.p01 .callout-line{width:210px;height:1px;background:var(--red);margin-top:18px;transform:rotate(22deg);transform-origin:left center;opacity:.65}
+.p01 .scan{position:absolute;left:0;top:0;width:390px;height:3px;background:var(--red);box-shadow:0 0 22px rgba(255,59,47,.75);opacity:.7;z-index:3}
+
+/* p02 additions */
+
+.p02 .timeline{position:absolute;left:930px;top:280px;width:110px;display:flex;flex-direction:column;align-items:flex-start;opacity:.5;font-size:13px}
+.p02 .timeline i{display:block;width:1px;height:72px;background:rgba(242,236,225,.35);margin:8px 0 8px 4px}
+.p02 .meter{position:absolute;right:90px;bottom:96px;width:220px}
+.p02 .meter .mono{font-size:14px;opacity:.6}
+.p02 .meter-track{height:10px;border:1px solid rgba(242,236,225,.25);margin-top:10px;padding:2px}
+.p02 .meter-track i{display:block;height:100%;width:0;background:var(--red)}
+.p02 .data{position:absolute;left:90px;bottom:88px;font-size:14px;line-height:1.9;opacity:.55}
+.p02 .data b{color:var(--bone);font-weight:700}
+
+/* p03 additions */
+.p03 .ghost{position:absolute;left:470px;top:320px;font-size:330px;font-weight:900;line-height:.8;letter-spacing:-.08em;color:rgba(14,13,11,.04);z-index:0}
+.p03 .tl{position:absolute;left:360px;top:700px;width:900px;height:42px;z-index:2}
+.p03 .tl-line{position:absolute;left:0;right:0;top:18px;height:1px;background:rgba(14,13,11,.28)}
+.p03 .tl .tick{position:absolute;top:12px;width:1px;height:13px;background:rgba(14,13,11,.45)}
+.p03 .tl-dot{position:absolute;top:10px;width:17px;height:17px;border-radius:50%;background:var(--red);box-shadow:0 0 22px rgba(255,59,47,.7);transform:translateX(-50%)}
+.p03 .tl em{position:absolute;top:30px;font-style:normal;font-family:var(--mono);font-size:12px;letter-spacing:.16em;opacity:.55}
+.p03 .readout{position:absolute;right:120px;top:760px;font-size:14px;line-height:1.9;text-align:right;opacity:.55;z-index:2}
+
+/* p04 additions */
+.p04 .chart{position:absolute;left:90px;top:500px;width:380px;height:340px}
+.p04 .chart-title{font-size:14px;opacity:.55;letter-spacing:.18em}
+.p04 .baseline{position:absolute;left:0;right:0;bottom:30px;height:1px;background:rgba(242,236,225,.28)}
+.p04 .bar{position:absolute;bottom:30px;width:78px;height:0;transition:none}
+.p04 .bar.loss{left:40px;background:var(--red)}
+.p04 .bar.gain{left:190px;border:1px solid rgba(242,236,225,.55);background:rgba(242,236,225,.06)}
+.p04 .bar span{position:absolute;top:-34px;left:0;width:100%;text-align:center;font-family:var(--mono);font-size:15px;letter-spacing:.1em;color:var(--bone)}
+.p04 .bar.loss span{color:var(--red)}
+.p04 .chart-note{position:absolute;left:300px;bottom:36px;font-size:12px;line-height:1.8;opacity:.55}
+
+/* p05 additions */
+.p05 .end{left:100px;right:760px;top:200px}
+.p05 .end .l1{font-size:86px}
+.p05 .end .l2{font-size:116px}
+.p05 .wall{position:absolute;right:100px;top:220px;width:560px;display:flex;flex-direction:column;gap:12px}
+.p05 .wall-title{font-size:14px;opacity:.5;letter-spacing:.18em;margin-bottom:4px}
+.p05 .card{position:relative;border:1px solid rgba(242,236,225,.24);padding:16px 20px 16px 74px;display:flex;flex-direction:column;gap:3px;opacity:0;transform:translateY(18px)}
+.p05 .card .no{position:absolute;left:20px;top:18px;font-family:var(--mono);font-size:14px;color:var(--red);letter-spacing:.12em}
+.p05 .card b{font-size:30px;font-weight:900;letter-spacing:-.02em}
+.p05 .card em{font-style:normal;font-size:15px;color:rgba(242,236,225,.55)}
+.p05 .card.hot{background:var(--red);border-color:var(--red);color:var(--ink)}
+.p05 .card.hot .no{color:var(--ink)}
+.p05 .card.hot em{color:rgba(14,13,11,.7)}
+.p05 .cta{position:absolute;right:100px;bottom:110px;border:1px solid var(--red);color:var(--red);padding:16px 26px;font-family:var(--mono);font-size:15px;letter-spacing:.12em;opacity:0}
+.p05 .cta span{margin-left:18px}
+
+
+/* p02 fill + fixes */
+.p02 .ghost{position:absolute;left:500px;top:250px;font-size:300px;font-weight:900;letter-spacing:-.07em;color:rgba(242,236,225,.035);z-index:0;line-height:.8}
+.p02 .timeline::before{content:"";position:absolute;left:4px;top:18px;bottom:18px;width:1px;background:rgba(242,236,225,.18)}
+.p02 .timeline span,.p02 .timeline i{position:relative;z-index:1}
+
+/* density pass */
+.p01 .h99{font-size:238px}
+.p01 h1{font-size:90px}
+.p01 .notes{position:absolute;left:90px;top:700px;width:760px;border-top:1px solid rgba(14,13,11,.2);font-size:14px}
+.p01 .notes div{display:flex;align-items:center;gap:18px;padding:11px 0;border-bottom:1px solid rgba(14,13,11,.12)}
+.p01 .notes b{color:var(--red);width:30px}
+.p01 .notes span{flex:1;letter-spacing:.12em}
+.p01 .notes em{font-style:normal;color:var(--red);font-weight:700}
+
+.p02 .line{font-size:110px}
+
+.p03 .head .txt{font-size:56px}
+
+.p04 .head h1{font-size:90px}
+.p04 .beam{left:760px;width:820px;top:650px}
+.p04 .pivot{left:1170px;top:650px}
+.p04 .chart{left:90px;top:460px;width:440px;height:370px}
+.p04 .bar{width:90px}
+.p04 .bar.loss{left:50px}
+.p04 .bar.gain{left:220px}
+.p04 .chart-note{left:340px;bottom:36px}
+
+.p05 .end .l1{font-size:88px}
+.p05 .end .l2{font-size:118px}
+.p05 .subquote{position:absolute;left:100px;bottom:220px;width:900px;font-size:26px;line-height:1.6;color:rgba(242,236,225,.65);opacity:0}
+
+.p04 .ghost2{position:absolute;right:40px;top:100px;font-size:340px;font-weight:900;letter-spacing:-.08em;line-height:.8;color:rgba(242,236,225,.035);z-index:0}
