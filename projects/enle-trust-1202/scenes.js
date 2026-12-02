@@ -27,6 +27,7 @@
       <div class="bg-grid"></div><div class="glow"></div><div class="glow2"></div>
       <div class="frame"></div><div class="grain"></div>
       <div class="chaprail">${rails}</div>
+      ${['p05', 'p11', 'p15', 'p23', 'p31', 'p39'].includes(spec.id) ? `<div class="chapcard" id="chapcard"><span>CHAPTER</span><b>${String(chNo).padStart(2, '0')}</b><em>${esc(String(spec.chapter).slice(3))}</em></div>` : ''}
       <div class="ghostpage">${String(pageNo).padStart(2, '0')}</div>
       ${spec.type === 'statement' || spec.type === 'end' ? '' : `<div class="bgword">${esc(spec.word || String(title[1] || '').slice(0, 2))}</div>`}
       <div class="topline"><span>${esc(spec.chapter)}</span><span>${esc(spec.id).toUpperCase()} / ${total}</span></div>
@@ -69,6 +70,15 @@
         el.style.opacity = String(q * 0.65);
         el.style.transform = `translateY(${((1 - q) * 10).toFixed(1)}px)`;
       });
+      const cc = rootEl.querySelector('#chapcard');
+      if (cc) {
+        const out = clamp((t - 0.72) / 0.28);
+        if (t > 1.0) cc.style.display = 'none';
+        else {
+          cc.style.opacity = String(1 - out);
+          cc.style.transform = `translateY(${(-44 * out).toFixed(1)}px)`;
+        }
+      }
     });
     if (window.TRUST_ART && TRUST_ART[spec.id]) {
       motif.innerHTML = TRUST_ART[spec.id](spec);
@@ -95,6 +105,11 @@
           d.style.opacity = String(q * 0.9);
         });
         if (art) art.style.opacity = String(0.45 + 0.55 * eo(lt / 0.65));
+        if (art) {
+          const z = 1 + 0.03 * eo(lt / Math.max(2, P.endT));
+          art.style.transform = `scale(${z.toFixed(4)})`;
+          art.style.transformOrigin = 'center';
+        }
       });
     } else {
       (MOTIF[spec.type] || MOTIF.statement)(P, rootEl, spec, motif, { clamp, eo, ei, esc });
