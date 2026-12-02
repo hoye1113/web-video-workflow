@@ -1,0 +1,121 @@
+﻿/* 信任修复 · 横屏长片视觉层（叠在 signal.css 的 .sig 基础上） */
+.tr .head{position:absolute;left:80px;top:150px;width:1020px;z-index:3}
+.tr .head .kicker{font-size:18px;letter-spacing:.2em;color:var(--red);margin-bottom:20px}
+.tr .head h1{font-size:92px;line-height:1.04;letter-spacing:-.05em;font-weight:900;margin:0}
+.tr .head h1 .accent{color:var(--red)}
+.tr .head .note{font-size:26px;line-height:1.55;color:currentColor;opacity:.62;margin-top:24px;max-width:900px}
+.tr .motif{position:absolute;right:60px;top:170px;width:820px;height:740px;z-index:2}
+.tr .labels{position:absolute;left:80px;bottom:96px;display:flex;gap:42px;z-index:4}
+.tr .labels .row{display:flex;flex-direction:column;gap:6px;min-width:150px;border-left:1px solid currentColor;padding-left:14px;opacity:.65}
+.tr .labels .k{font-family:var(--mono);font-size:12px;letter-spacing:.16em;opacity:.65}
+.tr .labels .v{font-family:var(--mono);font-size:16px;letter-spacing:.08em;font-weight:700}
+.tr .footline{font-family:var(--mono);font-size:13px;letter-spacing:.16em;opacity:.45}
+.tr .topline{font-family:var(--mono);font-size:13px;letter-spacing:.16em;opacity:.55}
+
+/* statement */
+.tr-statement .head{left:80px;top:230px;width:1240px}
+.tr-statement .head h1{font-size:110px}
+.tr-statement .ghostword{position:absolute;right:20px;bottom:0;font-size:560px;font-weight:900;line-height:.72;letter-spacing:-.12em;color:rgba(14,13,11,.055);-webkit-text-stroke:0;opacity:1;z-index:1;user-select:none}
+.tr-statement .redline{position:absolute;left:60px;top:80px;width:2px;height:560px;background:var(--red);opacity:.7;z-index:2}
+.tr-statement .redline::before,.tr-statement .redline::after{content:"";position:absolute;left:-5px;width:12px;height:12px;border-radius:50%;background:var(--red)}
+.tr-statement .redline::before{top:-6px}.tr-statement .redline::after{bottom:-6px}
+.tr-statement.dark .ghostword{color:rgba(242,236,225,.065)}
+
+/* crack */
+.tr-crack .crack{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.tr-crack .crack path{fill:none;stroke:var(--red);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.tr-crack .crack .ghost{stroke:currentColor;opacity:.18;stroke-width:2}
+.tr-crack .block{position:absolute;top:230px;width:300px;padding:18px 20px;border:1px solid currentColor;opacity:.5}
+.tr-crack .block.left{left:20px}
+.tr-crack .block.right{right:20px;text-align:right}
+.tr-crack .block b{display:block;font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--red);margin-bottom:10px}
+.tr-crack .block span{font-size:22px;font-weight:700;line-height:1.4}
+.tr-crack .shards i{position:absolute;width:5px;height:5px;background:var(--red);opacity:.6}
+
+/* radar */
+.tr-radar .radar{position:absolute;left:50%;top:50%;width:620px;height:620px;transform:translate(-50%,-50%)}
+.tr-radar .ring{position:absolute;left:50%;top:50%;border:1px solid currentColor;border-radius:50%;transform:translate(-50%,-50%);opacity:.25}
+.tr-radar .ring.r1{width:100%;height:100%}
+.tr-radar .ring.r2{width:66%;height:66%;opacity:.2}
+.tr-radar .ring.r3{width:33%;height:33%;opacity:.16}
+.tr-radar .cross{position:absolute;left:50%;top:0;bottom:0;width:1px;background:currentColor;opacity:.12}
+.tr-radar .cross.h{left:0;right:0;top:50%;bottom:auto;width:auto;height:1px}
+.tr-radar .sweep{position:absolute;left:50%;top:50%;width:310px;height:2px;transform-origin:left center;background:linear-gradient(90deg,var(--red),transparent);box-shadow:0 0 18px rgba(255,59,47,.5)}
+.tr-radar .blip{position:absolute;width:12px;height:12px;border-radius:50%;background:var(--red);box-shadow:0 0 18px rgba(255,59,47,.8)}
+.tr-radar .tag{position:absolute;font-family:var(--mono);font-size:12px;letter-spacing:.16em;opacity:.6}
+
+/* loop */
+.tr-loop .loop{position:absolute;left:50%;top:50%;width:560px;height:560px;transform:translate(-50%,-50%)}
+.tr-loop .loopring{position:absolute;inset:0;border:2px dashed var(--red);border-radius:50%;opacity:.55}
+.tr-loop .node{position:absolute;width:150px;padding:12px 10px;border:1px solid currentColor;background:transparent;text-align:center;font-size:22px;font-weight:800;line-height:1.3;transform:translate(-50%,-50%)}
+.tr-loop .node b{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.15em;color:var(--red);margin-bottom:6px}
+.tr-loop .center{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:38px;font-weight:900;color:var(--red);letter-spacing:.08em}
+.tr-loop .arrow{position:absolute;left:50%;top:50%;width:2px;height:280px;background:linear-gradient(var(--red),transparent);transform-origin:top center;opacity:.5}
+
+/* steps */
+.tr-steps .steps{position:absolute;left:0;right:0;top:90px;display:flex;flex-direction:column;gap:26px}
+.tr-steps .step{position:relative;display:grid;grid-template-columns:70px 1fr;align-items:center;gap:18px;padding:22px 24px;border:1px solid currentColor;opacity:0;transform:translateY(18px)}
+.tr-steps .step b{font-family:var(--mono);font-size:24px;color:var(--red)}
+.tr-steps .step span{font-size:26px;font-weight:700;line-height:1.35}
+.tr-steps .step i{position:absolute;left:0;bottom:0;height:3px;background:var(--red);width:0}
+
+/* window */
+.tr-window .win{position:absolute;left:40px;right:40px;top:80px;bottom:80px;border:1px solid currentColor;overflow:hidden}
+.tr-window .winbar{height:34px;border-bottom:1px solid currentColor;display:flex;align-items:center;gap:8px;padding:0 14px;opacity:.5}
+.tr-window .winbar i{width:8px;height:8px;border-radius:50%;background:var(--red);display:block}
+.tr-window .row{display:flex;justify-content:space-between;padding:20px 24px;border-bottom:1px solid currentColor;font-family:var(--mono);font-size:15px;letter-spacing:.08em;opacity:.7}
+.tr-window .row b{color:var(--red)}
+.tr-window .scan{position:absolute;left:0;right:0;height:2px;background:var(--red);box-shadow:0 0 24px rgba(255,59,47,.7);opacity:.7}
+.tr-window .glass{position:absolute;inset:0;background:linear-gradient(120deg,rgba(255,255,255,.08),transparent 55%);pointer-events:none}
+
+/* mirror */
+.tr-mirror .mirror{position:absolute;inset:40px 20px;display:grid;grid-template-columns:1fr 1fr;gap:0}
+.tr-mirror .panel{position:relative;border:1px solid currentColor;padding:30px;display:flex;flex-direction:column;justify-content:center;gap:12px;opacity:.7}
+.tr-mirror .panel + .panel{border-left:0}
+.tr-mirror .panel b{font-family:var(--mono);font-size:12px;letter-spacing:.2em;color:var(--red)}
+.tr-mirror .panel span{font-size:30px;font-weight:800;line-height:1.35}
+.tr-mirror .split{position:absolute;left:50%;top:0;bottom:0;width:1px;background:var(--red);opacity:.7}
+.tr-mirror .mirrorword{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-90deg);font-family:var(--mono);font-size:12px;letter-spacing:.4em;color:var(--red);opacity:.7}
+
+/* dial */
+.tr-dial .dial{position:absolute;left:50%;top:52%;width:640px;height:420px;transform:translate(-50%,-50%)}
+.tr-dial svg{width:100%;height:100%;overflow:visible}
+.tr-dial .arc{fill:none;stroke:currentColor;stroke-width:2;opacity:.2}
+.tr-dial .zone{fill:none;stroke-width:14;stroke-linecap:butt;opacity:.75}
+.tr-dial .needle{stroke:var(--red);stroke-width:4;stroke-linecap:round;transform-origin:320px 360px}
+.tr-dial .hub{fill:var(--red)}
+.tr-dial .diallabel{position:absolute;bottom:0;font-family:var(--mono);font-size:13px;letter-spacing:.16em;opacity:.65}
+.tr-dial .diallabel.l{left:0}.tr-dial .diallabel.r{right:0}
+
+/* bridge */
+.tr-bridge .bridge{position:absolute;inset:40px 20px}
+.tr-bridge .bridge svg{width:100%;height:100%;overflow:visible}
+.tr-bridge .bridge path{fill:none;stroke:var(--red);stroke-width:5;stroke-linecap:round}
+.tr-bridge .tower{position:absolute;bottom:60px;width:170px;text-align:center}
+.tr-bridge .tower.left{left:40px}.tr-bridge .tower.right{right:40px}
+.tr-bridge .tower b{display:block;font-size:30px;font-weight:900}
+.tr-bridge .tower span{font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--red)}
+.tr-bridge .midlabel{position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);font-family:var(--mono);font-size:14px;letter-spacing:.25em;color:var(--red)}
+.tr-bridge .dot{position:absolute;left:50%;top:50%;width:14px;height:14px;border-radius:50%;background:var(--red);transform:translate(-50%,-50%);box-shadow:0 0 24px rgba(255,59,47,.8)}
+
+/* end */
+.tr-end .head{left:80px;top:230px;width:1400px}
+.tr-end .head h1{font-size:118px}
+.tr-end .endmark{position:absolute;right:90px;bottom:120px;width:22px;height:22px;border-radius:50%;background:var(--red);box-shadow:0 0 40px rgba(255,59,47,.7)}
+.tr-end .cta{position:absolute;left:80px;bottom:120px;border:1px solid var(--red);padding:16px 24px;font-family:var(--mono);font-size:14px;letter-spacing:.12em;color:var(--red)}
+
+/* 适配 stage */
+@media (max-width: 1400px){.tr .head h1{font-size:80px}}
+
+
+.tr-dial .needlebar{position:absolute;left:318px;bottom:60px;width:4px;height:235px;background:var(--red);transform-origin:bottom center;border-radius:2px;box-shadow:0 0 14px rgba(255,59,47,.55)}
+.tr-dial .needlebar::before{content:"";position:absolute;left:-7px;top:-16px;border-left:9px solid transparent;border-right:9px solid transparent;border-bottom:18px solid var(--red)}
+
+.tr-crack .ghostword,.tr-bridge .ghostword,.tr-dial .ghostword{position:absolute;right:0;bottom:0;font-size:470px;font-weight:900;line-height:.72;letter-spacing:-.08em;color:rgba(14,13,11,.045);z-index:0;user-select:none}
+.tr-crack.dark .ghostword,.tr-bridge.dark .ghostword,.tr-dial.dark .ghostword{color:rgba(242,236,225,.055)}
+.tr-crack .crack,.tr-bridge .bridge,.tr-dial .dial{position:relative;z-index:2}
+.tr-window .winbig{position:absolute;right:18px;bottom:88px;font-size:190px;font-weight:900;line-height:.8;letter-spacing:-.06em;color:var(--red);opacity:.10;z-index:1}
+.tr-window .winmeter{position:absolute;left:24px;right:24px;bottom:18px;display:flex;align-items:center;gap:14px;border-top:1px solid currentColor;padding-top:12px;font-family:var(--mono);font-size:13px;letter-spacing:.14em;opacity:.6;z-index:2}
+.tr-window .winmeter b{color:var(--red);font-weight:700}
+.tr-window .winmeter .bar{flex:1;height:6px;background:rgba(255,255,255,.08);position:relative}
+.tr-window .winmeter .bar i{position:absolute;left:0;top:0;bottom:0;width:82%;background:var(--red)}
