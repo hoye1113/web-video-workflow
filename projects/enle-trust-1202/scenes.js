@@ -70,7 +70,35 @@
         el.style.transform = `translateY(${((1 - q) * 10).toFixed(1)}px)`;
       });
     });
-    (MOTIF[spec.type] || MOTIF.statement)(P, rootEl, spec, motif, { clamp, eo, ei, esc });
+    if (window.TRUST_ART && TRUST_ART[spec.id]) {
+      motif.innerHTML = TRUST_ART[spec.id](spec);
+      const art = motif.querySelector('.art');
+      const draws = Array.from(motif.querySelectorAll('.draw'));
+      draws.forEach((d) => {
+        try {
+          const len = d.getTotalLength();
+          d.style.strokeDasharray = `${len} ${len}`;
+          d.style.strokeDashoffset = String(len);
+        } catch (e) { /* geometry without length */ }
+      });
+      P.tick((lt) => {
+        const p = eo(lt / 1.15);
+        draws.forEach((d) => {
+          try {
+            const len = d.getTotalLength();
+            d.style.strokeDashoffset = String(len * (1 - p));
+          } catch (e) { /* ignore */ }
+        });
+        const dots = motif.querySelectorAll('.art-dot');
+        dots.forEach((d, i) => {
+          const q = eo((lt - 0.1 - i * 0.006) / 0.45);
+          d.style.opacity = String(q * 0.9);
+        });
+        if (art) art.style.opacity = String(0.45 + 0.55 * eo(lt / 0.65));
+      });
+    } else {
+      (MOTIF[spec.type] || MOTIF.statement)(P, rootEl, spec, motif, { clamp, eo, ei, esc });
+    }
   };
 
   const MOTIF = {};

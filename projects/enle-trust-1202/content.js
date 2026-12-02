@@ -149,6 +149,16 @@ window.TRUST_SPEC = {
   "sides": [
    "那件错事",
    "你的预判"
+  ],
+  "leftRows": [
+   "事件 / 1 次",
+   "过去的事",
+   "已发生"
+  ],
+  "rightRows": [
+   "预判 / 99 次",
+   "脑内小剧场",
+   "停不下"
   ]
  },
  "p08": {
@@ -215,7 +225,17 @@ window.TRUST_SPEC = {
   ],
   "layout": "l",
   "accent": "#FF9F43",
-  "accent2": "#2DE2D0"
+  "accent2": "#2DE2D0",
+  "leftRows": [
+   "紧绷 / 全天",
+   "随时待命",
+   "耗尽自己"
+  ],
+  "rightRows": [
+   "消耗 / 自己",
+   "睡不着",
+   "反复想"
+  ]
  },
  "p11": {
   "id": "p11",
@@ -398,7 +418,17 @@ window.TRUST_SPEC = {
   ],
   "layout": "l",
   "accent": "#F0C24B",
-  "accent2": "#FF6B5A"
+  "accent2": "#FF6B5A",
+  "leftRows": [
+   "耐心 / 接住",
+   "不急着反驳",
+   "陪着"
+  ],
+  "rightRows": [
+   "情绪 / 平复",
+   "慢慢走出",
+   "重建"
+  ]
  },
  "p19": {
   "id": "p19",
@@ -512,7 +542,17 @@ window.TRUST_SPEC = {
   ],
   "layout": "l",
   "accent": "#A6E05C",
-  "accent2": "#2DE2D0"
+  "accent2": "#2DE2D0",
+  "leftRows": [
+   "困在受害者情绪",
+   "反复追问",
+   "越想越痛"
+  ],
+  "rightRows": [
+   "看见改变",
+   "理性看待",
+   "配合修复"
+  ]
  },
  "p24": {
   "id": "p24",
@@ -630,7 +670,7 @@ window.TRUST_SPEC = {
  },
  "p29": {
   "id": "p29",
-  "type": "statement",
+  "type": "dial",
   "theme": "dark",
   "chapter": "05 受伤方的功课",
   "kicker": "最好的状态",
@@ -645,12 +685,11 @@ window.TRUST_SPEC = {
   ],
   "zones": [
    "适度警觉",
-   "守住底线"
+   "过度多疑"
   ],
   "layout": "l",
   "accent": "#A6E05C",
-  "accent2": "#2DE2D0",
-  "word": "度"
+  "accent2": "#2DE2D0"
  },
  "p30": {
   "id": "p30",
@@ -710,7 +749,17 @@ window.TRUST_SPEC = {
   ],
   "layout": "c",
   "accent": "#6C9BFF",
-  "accent2": "#FF6B5A"
+  "accent2": "#FF6B5A",
+  "leftRows": [
+   "觉得自己不够好",
+   "留不住他",
+   "提前预设"
+  ],
+  "rightRows": [
+   "正常社交",
+   "当成背叛",
+   "越推越远"
+  ]
  },
  "p33": {
   "id": "p33",

@@ -225,3 +225,15 @@
 .tr-dial .diallabel{font-size:18px}
 .tr-dial .ghostword{font-size:520px}
 .tr-statement .ghostword{font-size:600px}
+
+/* ── 每页专属 SVG 插画 ───────────────────────────────── */
+.tr .art{width:100%;height:100%;overflow:visible}
+.tr .art .draw{fill:none;stroke:var(--red);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.tr .art .thin{stroke-width:1.4;opacity:.55}
+.tr .art .bone{stroke:#F2ECE1;opacity:.35}
+.tr .art .accent{stroke:var(--accent2)}
+.tr .art .fillR{fill:var(--red);stroke:none}
+.tr .art .art-text{fill:#F2ECE1;font-family:var(--mono);letter-spacing:.10em;opacity:.72}
+.tr .art .art-text.big{font-family:var(--sans);font-weight:900;letter-spacing:-.04em;opacity:.92}
+.tr .art .art-text.dim{opacity:.45}
+.tr .art .art-dot{fill:var(--red);opacity:0}
