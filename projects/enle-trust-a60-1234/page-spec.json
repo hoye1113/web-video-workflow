@@ -1,0 +1,587 @@
+[
+ {
+  "id": "p01",
+  "title": "罗森塔尔效应",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p02",
+  "title": "这份心意",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p03",
+  "title": "越来越有担当",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p04",
+  "title": "阿天想告诉你",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p05",
+  "title": "阿天给屏幕前的你",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p06",
+  "title": "他随机挑出了一批学生名单",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p07",
+  "title": "名单上的孩子",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p08",
+  "title": "这些孩子",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p09",
+  "title": "态度一举一动",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p10",
+  "title": "每天都在你的婚姻里",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p11",
+  "title": "你以为自己是在提醒他纠正他",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p12",
+  "title": "你永远都是这样",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p13",
+  "title": "所以你的话分量才最重",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p14",
+  "title": "越来越糟糕",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p15",
+  "title": "再看那些恩爱的夫妻",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p16",
+  "title": "感情反而越来越甜",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p17",
+  "title": "老公辛苦加班他会说",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p18",
+  "title": "你平时对我真的很好",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p19",
+  "title": "越来越体贴",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p20",
+  "title": "你认定他差劲",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p21",
+  "title": "无限放大",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p22",
+  "title": "满眼全是矛盾",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p23",
+  "title": "我每天给到他的",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p24",
+  "title": "想要他上镜",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p25",
+  "title": "真的很暖",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p26",
+  "title": "一直憋着不难受吗",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p27",
+  "title": "这件事你没做好",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p28",
+  "title": "对人的否定才是摧毁",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p29",
+  "title": "心里却全是失望和怀疑",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p30",
+  "title": "而且罗森塔尔效应",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p31",
+  "title": "最后真的把幸福推远",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p32",
+  "title": "阿天一直很喜欢一句话",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p33",
+  "title": "你的挑剔抱怨否定",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p34",
+  "title": "收起那些伤人的负面语言",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p35",
+  "title": "活成你真正想要的模样",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p36",
+  "title": "我用了一个狠招",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p37",
+  "title": "你才有机会走进他心里",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p38",
+  "title": "我是阿天",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ },
+ {
+  "id": "p39",
+  "title": "陪着你一起寻找方向",
+  "asset": "",
+  "theme": "day",
+  "cam": "push40",
+  "reveal": [
+   0.3,
+   1,
+   0.2,
+   1.5
+  ],
+  "lights": [],
+  "texts": []
+ }
+]
