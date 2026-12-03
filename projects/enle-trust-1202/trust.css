@@ -259,3 +259,37 @@
 .tr .labels .k{font-size:18px}
 .tr .head .kicker{font-size:26px}
 .tr .topline,.tr .footline{font-size:17px}
+
+/* ── 色彩/字号 pass：中性黑灰 + 实色文字 + 亮一档章节色 ── */
+.tr{background:#0A0C10;color:#F2F4F7}
+.tr .bg-grid{background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:90px 90px}
+.tr .glow{background:radial-gradient(circle,rgba(255,255,255,.05),transparent 66%);opacity:1}
+.tr .glow2{background:radial-gradient(circle,rgba(255,255,255,.035),transparent 66%);opacity:1}
+.tr .topline,.tr .footline{color:#98A2B3;opacity:1;font-size:18px}
+.tr .vlabel{color:#98A2B3;opacity:1;font-size:16px}
+.tr .head h1{color:#F2F4F7}
+.tr .head .kicker{color:var(--red);font-size:28px}
+.tr .pullquote{color:#C7CDD6;background:rgba(10,12,16,.84);padding:22px 26px;border-left:3px solid var(--red)}
+.tr.lay-r .pullquote{background:rgba(10,12,16,.84)}
+.tr.lay-c .pullquote{background:rgba(10,12,16,.84);padding:18px 20px}
+.tr.lay-b .pullquote{background:rgba(10,12,16,.84)}
+.tr .labels{background:rgba(10,12,16,.84);padding:14px 18px}
+.tr .labels .row{opacity:1;border-left:3px solid var(--red);padding-left:18px}
+.tr .labels .k{color:#98A2B3;opacity:1;font-size:18px}
+.tr .labels .v{color:var(--accent2);opacity:1;font-size:34px}
+.tr .art .art-text{fill:#C7CDD6;opacity:1}
+.tr .art .art-text.big{fill:#F2F4F7;opacity:1}
+.tr .art .art-text.dim{fill:#98A2B3;opacity:1}
+.tr .ghostpage{opacity:.035}
+.tr .bgword{opacity:.028}
+.tr .chapcard{background:#0A0C10}
+
+/* 手机端最后一档放大 */
+.tr .pullquote{font-size:50px}
+.tr .labels .v{font-size:40px}
+.tr .labels .k{font-size:20px}
+.tr .topline,.tr .footline{font-size:20px}
+.tr .vlabel{font-size:18px}
+.tr .head .kicker{font-size:30px}
+
+.tr .pullquote{text-wrap:balance;line-break:strict}

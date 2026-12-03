@@ -5,7 +5,10 @@
   const P = (d, c = 'draw') => `<path class="${c}" d="${d}"/>`;
   const C = (cx, cy, r, c = 'draw') => `<circle class="${c}" cx="${cx}" cy="${cy}" r="${r}"/>`;
   const R = (x, y, w, h, c = 'draw') => `<rect class="${c}" x="${x}" y="${y}" width="${w}" height="${h}"/>`;
-  const T = (x, y, t, size = 16, c = 'art-text', anchor = 'start') => `<text class="${c}" x="${x}" y="${y}" font-size="${size}" text-anchor="${anchor}">${esc(t)}</text>`;
+  const T = (x, y, t, size = 16, c = 'art-text', anchor = 'start') => {
+    const s = size < 24 ? 24 : size;
+    return `<text class="${c}" x="${x}" y="${y}" font-size="${s}" text-anchor="${anchor}">${esc(t)}</text>`;
+  };
   const DOT = (x, y, r = 8, c = 'art-dot') => `<circle class="${c}" cx="${x}" cy="${y}" r="${r}"/>`;
   const A = {};
 

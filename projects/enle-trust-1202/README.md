@@ -14,7 +14,7 @@
 | 版式 | 标题位置 **左 / 右 / 中 / 底** 轮换；每页章节轨、页码 ghost、网格光晕、数据标签 |
 | 插画 | **43 页各自专属 SVG 插画**；同一图形母题最多 5/43（11.6%），低于 20% |
 | 节奏 | 6 个章节卡；页面轻 tick + 章节 whoosh/boom；插画 3% 微推 |
-| 成片 | `out/enle-trust-1202-rhythm-sfx-43-无字幕.mp4`（53.9MB） |
+| 成片 | `out/enle-trust-1202-color2-sfx-43-无字幕.mp4`（53.9MB） |
 | 字幕 | `out/字幕.srt`（外部字幕，不烧录） |
 | 交付 | `E:\video-factory\enle-trust-1202\` |
 
@@ -33,7 +33,7 @@
 ```powershell
 cd projects/enle-trust-1202
 $env:VF_STAGE="1920x1080"
-node engine/tools/render.mjs --skip-subs --fps 30 --workers 4 --name enle-trust-1202-rhythm-sfx-43
+node engine/tools/render.mjs --skip-subs --fps 30 --workers 4 --name enle-trust-1202-color2-sfx-43
 ```
 
 原声切条：`tools/audio_film7.py enle-trust-1202 experiments/transcribe/1202-enle-fixed.json experiments/transcribe/1202-enle.wav --style signal-demo --page-sec 11.5 --page-chars 60`

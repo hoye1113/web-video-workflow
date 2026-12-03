@@ -16,8 +16,8 @@ window.TRUST_SPEC = {
   ],
   "word": "刺",
   "layout": "c",
-  "accent": "#FF4D3D",
-  "accent2": "#6C9BFF"
+  "accent": "#FF6B6B",
+  "accent2": "#7FB2FF"
  },
  "p02": {
   "id": "p02",
@@ -35,8 +35,8 @@ window.TRUST_SPEC = {
    "痛 / 真实"
   ],
   "layout": "b",
-  "accent": "#FF4D3D",
-  "accent2": "#6C9BFF"
+  "accent": "#FF6B6B",
+  "accent2": "#7FB2FF"
  },
  "p03": {
   "id": "p03",
@@ -54,8 +54,8 @@ window.TRUST_SPEC = {
    "防备 / 启动"
   ],
   "layout": "r",
-  "accent": "#FF4D3D",
-  "accent2": "#6C9BFF"
+  "accent": "#FF6B6B",
+  "accent2": "#7FB2FF"
  },
  "p04": {
   "id": "p04",
@@ -73,8 +73,8 @@ window.TRUST_SPEC = {
    "防备 / 常开"
   ],
   "layout": "l",
-  "accent": "#FF4D3D",
-  "accent2": "#6C9BFF"
+  "accent": "#FF6B6B",
+  "accent2": "#7FB2FF"
  },
  "p05": {
   "id": "p05",
@@ -96,8 +96,8 @@ window.TRUST_SPEC = {
    "风险感"
   ],
   "layout": "c",
-  "accent": "#FF9F43",
-  "accent2": "#2DE2D0"
+  "accent": "#F5B544",
+  "accent2": "#35D6D0"
  },
  "p06": {
   "id": "p06",
@@ -120,8 +120,8 @@ window.TRUST_SPEC = {
    "最坏剧情"
   ],
   "layout": "r",
-  "accent": "#FF9F43",
-  "accent2": "#2DE2D0"
+  "accent": "#F5B544",
+  "accent2": "#35D6D0"
  },
  "p07": {
   "id": "p07",
@@ -144,8 +144,8 @@ window.TRUST_SPEC = {
    "反复内耗"
   ],
   "layout": "l",
-  "accent": "#FF9F43",
-  "accent2": "#2DE2D0",
+  "accent": "#F5B544",
+  "accent2": "#35D6D0",
   "sides": [
    "那件错事",
    "你的预判"
@@ -177,8 +177,8 @@ window.TRUST_SPEC = {
    "心口 / 刺痛"
   ],
   "layout": "r",
-  "accent": "#FF9F43",
-  "accent2": "#2DE2D0"
+  "accent": "#F5B544",
+  "accent2": "#35D6D0"
  },
  "p09": {
   "id": "p09",
@@ -201,8 +201,8 @@ window.TRUST_SPEC = {
    "彼此伤害"
   ],
   "layout": "c",
-  "accent": "#FF9F43",
-  "accent2": "#2DE2D0"
+  "accent": "#F5B544",
+  "accent2": "#35D6D0"
  },
  "p10": {
   "id": "p10",
@@ -224,8 +224,8 @@ window.TRUST_SPEC = {
    "熬的是你"
   ],
   "layout": "l",
-  "accent": "#FF9F43",
-  "accent2": "#2DE2D0",
+  "accent": "#F5B544",
+  "accent2": "#35D6D0",
   "leftRows": [
    "紧绷 / 全天",
    "随时待命",
@@ -254,8 +254,8 @@ window.TRUST_SPEC = {
   ],
   "word": "问",
   "layout": "c",
-  "accent": "#2DE2D0",
-  "accent2": "#F0C24B"
+  "accent": "#35D6D0",
+  "accent2": "#F5B544"
  },
  "p12": {
   "id": "p12",
@@ -278,8 +278,8 @@ window.TRUST_SPEC = {
    "拼回去"
   ],
   "layout": "r",
-  "accent": "#2DE2D0",
-  "accent2": "#F0C24B"
+  "accent": "#35D6D0",
+  "accent2": "#F5B544"
  },
  "p13": {
   "id": "p13",
@@ -301,8 +301,8 @@ window.TRUST_SPEC = {
    "他"
   ],
   "layout": "l",
-  "accent": "#2DE2D0",
-  "accent2": "#F0C24B"
+  "accent": "#35D6D0",
+  "accent2": "#F5B544"
  },
  "p14": {
   "id": "p14",
@@ -321,8 +321,8 @@ window.TRUST_SPEC = {
   ],
   "word": "责",
   "layout": "c",
-  "accent": "#2DE2D0",
-  "accent2": "#F0C24B"
+  "accent": "#35D6D0",
+  "accent2": "#F5B544"
  },
  "p15": {
   "id": "p15",
@@ -345,8 +345,8 @@ window.TRUST_SPEC = {
    "不推责任"
   ],
   "layout": "l",
-  "accent": "#F0C24B",
-  "accent2": "#FF6B5A"
+  "accent": "#FF9E7A",
+  "accent2": "#FF6B6B"
  },
  "p16": {
   "id": "p16",
@@ -369,8 +369,8 @@ window.TRUST_SPEC = {
    "持续行动"
   ],
   "layout": "r",
-  "accent": "#F0C24B",
-  "accent2": "#FF6B5A",
+  "accent": "#FF9E7A",
+  "accent2": "#FF6B6B",
   "word": "改"
  },
  "p17": {
@@ -394,8 +394,8 @@ window.TRUST_SPEC = {
    "反复无常"
   ],
   "layout": "c",
-  "accent": "#F0C24B",
-  "accent2": "#FF6B5A"
+  "accent": "#FF9E7A",
+  "accent2": "#FF6B6B"
  },
  "p18": {
   "id": "p18",
@@ -417,8 +417,8 @@ window.TRUST_SPEC = {
    "接住情绪"
   ],
   "layout": "l",
-  "accent": "#F0C24B",
-  "accent2": "#FF6B5A",
+  "accent": "#FF9E7A",
+  "accent2": "#FF6B6B",
   "leftRows": [
    "耐心 / 接住",
    "不急着反驳",
@@ -451,8 +451,8 @@ window.TRUST_SPEC = {
    "手机坦荡"
   ],
   "layout": "r",
-  "accent": "#F0C24B",
-  "accent2": "#FF6B5A"
+  "accent": "#FF9E7A",
+  "accent2": "#FF6B6B"
  },
  "p20": {
   "id": "p20",
@@ -475,8 +475,8 @@ window.TRUST_SPEC = {
    "重建信任"
   ],
   "layout": "l",
-  "accent": "#F0C24B",
-  "accent2": "#FF6B5A"
+  "accent": "#FF9E7A",
+  "accent2": "#FF6B6B"
  },
  "p21": {
   "id": "p21",
@@ -498,8 +498,8 @@ window.TRUST_SPEC = {
    "走向外面"
   ],
   "layout": "r",
-  "accent": "#F0C24B",
-  "accent2": "#FF6B5A"
+  "accent": "#FF9E7A",
+  "accent2": "#FF6B6B"
  },
  "p22": {
   "id": "p22",
@@ -518,8 +518,8 @@ window.TRUST_SPEC = {
   ],
   "word": "家",
   "layout": "c",
-  "accent": "#F0C24B",
-  "accent2": "#FF6B5A"
+  "accent": "#FF9E7A",
+  "accent2": "#FF6B6B"
  },
  "p23": {
   "id": "p23",
@@ -541,8 +541,8 @@ window.TRUST_SPEC = {
    "修复功课"
   ],
   "layout": "l",
-  "accent": "#A6E05C",
-  "accent2": "#2DE2D0",
+  "accent": "#B6E36B",
+  "accent2": "#35D6D0",
   "leftRows": [
    "困在受害者情绪",
    "反复追问",
@@ -575,8 +575,8 @@ window.TRUST_SPEC = {
    "愿意交心"
   ],
   "layout": "r",
-  "accent": "#A6E05C",
-  "accent2": "#2DE2D0"
+  "accent": "#B6E36B",
+  "accent2": "#35D6D0"
  },
  "p25": {
   "id": "p25",
@@ -598,8 +598,8 @@ window.TRUST_SPEC = {
    "最坏脑补"
   ],
   "layout": "c",
-  "accent": "#A6E05C",
-  "accent2": "#2DE2D0"
+  "accent": "#B6E36B",
+  "accent2": "#35D6D0"
  },
  "p26": {
   "id": "p26",
@@ -622,8 +622,8 @@ window.TRUST_SPEC = {
    "需要配合"
   ],
   "layout": "l",
-  "accent": "#A6E05C",
-  "accent2": "#2DE2D0"
+  "accent": "#B6E36B",
+  "accent2": "#35D6D0"
  },
  "p27": {
   "id": "p27",
@@ -642,8 +642,8 @@ window.TRUST_SPEC = {
   ],
   "word": "信",
   "layout": "c",
-  "accent": "#A6E05C",
-  "accent2": "#2DE2D0"
+  "accent": "#B6E36B",
+  "accent2": "#35D6D0"
  },
  "p28": {
   "id": "p28",
@@ -665,8 +665,8 @@ window.TRUST_SPEC = {
    "0% 怀疑"
   ],
   "layout": "r",
-  "accent": "#A6E05C",
-  "accent2": "#2DE2D0"
+  "accent": "#B6E36B",
+  "accent2": "#35D6D0"
  },
  "p29": {
   "id": "p29",
@@ -688,8 +688,8 @@ window.TRUST_SPEC = {
    "过度多疑"
   ],
   "layout": "l",
-  "accent": "#A6E05C",
-  "accent2": "#2DE2D0"
+  "accent": "#B6E36B",
+  "accent2": "#35D6D0"
  },
  "p30": {
   "id": "p30",
@@ -707,8 +707,8 @@ window.TRUST_SPEC = {
    "多疑 / 过度"
   ],
   "layout": "r",
-  "accent": "#A6E05C",
-  "accent2": "#2DE2D0"
+  "accent": "#B6E36B",
+  "accent2": "#35D6D0"
  },
  "p31": {
   "id": "p31",
@@ -726,8 +726,8 @@ window.TRUST_SPEC = {
    "判断 / 失真"
   ],
   "layout": "l",
-  "accent": "#6C9BFF",
-  "accent2": "#FF6B5A"
+  "accent": "#7FB2FF",
+  "accent2": "#FF6B6B"
  },
  "p32": {
   "id": "p32",
@@ -748,8 +748,8 @@ window.TRUST_SPEC = {
    "预设背叛"
   ],
   "layout": "c",
-  "accent": "#6C9BFF",
-  "accent2": "#FF6B5A",
+  "accent": "#7FB2FF",
+  "accent2": "#FF6B6B",
   "leftRows": [
    "觉得自己不够好",
    "留不住他",
@@ -781,8 +781,8 @@ window.TRUST_SPEC = {
    "设置障碍"
   ],
   "layout": "r",
-  "accent": "#6C9BFF",
-  "accent2": "#FF6B5A"
+  "accent": "#7FB2FF",
+  "accent2": "#FF6B6B"
  },
  "p34": {
   "id": "p34",
@@ -804,8 +804,8 @@ window.TRUST_SPEC = {
    "释放安心"
   ],
   "layout": "l",
-  "accent": "#6C9BFF",
-  "accent2": "#FF6B5A"
+  "accent": "#7FB2FF",
+  "accent2": "#FF6B6B"
  },
  "p35": {
   "id": "p35",
@@ -827,8 +827,8 @@ window.TRUST_SPEC = {
    "信任"
   ],
   "layout": "r",
-  "accent": "#6C9BFF",
-  "accent2": "#FF6B5A"
+  "accent": "#7FB2FF",
+  "accent2": "#FF6B6B"
  },
  "p36": {
   "id": "p36",
@@ -847,8 +847,8 @@ window.TRUST_SPEC = {
   ],
   "word": "安",
   "layout": "c",
-  "accent": "#6C9BFF",
-  "accent2": "#FF6B5A"
+  "accent": "#7FB2FF",
+  "accent2": "#FF6B6B"
  },
  "p37": {
   "id": "p37",
@@ -867,8 +867,8 @@ window.TRUST_SPEC = {
   ],
   "word": "信",
   "layout": "l",
-  "accent": "#6C9BFF",
-  "accent2": "#FF6B5A",
+  "accent": "#7FB2FF",
+  "accent2": "#FF6B6B",
   "zones": [
    "在的时候",
    "消失之后"
@@ -889,8 +889,8 @@ window.TRUST_SPEC = {
    "幸福 / 无根"
   ],
   "layout": "b",
-  "accent": "#6C9BFF",
-  "accent2": "#FF6B5A"
+  "accent": "#7FB2FF",
+  "accent2": "#FF6B6B"
  },
  "p39": {
   "id": "p39",
@@ -912,8 +912,8 @@ window.TRUST_SPEC = {
    "契机"
   ],
   "layout": "c",
-  "accent": "#FF8A5C",
-  "accent2": "#A6E05C"
+  "accent": "#F5B544",
+  "accent2": "#B6E36B"
  },
  "p40": {
   "id": "p40",
@@ -936,8 +936,8 @@ window.TRUST_SPEC = {
    "走出阴影"
   ],
   "layout": "l",
-  "accent": "#FF8A5C",
-  "accent2": "#A6E05C"
+  "accent": "#F5B544",
+  "accent2": "#B6E36B"
  },
  "p41": {
   "id": "p41",
@@ -955,8 +955,8 @@ window.TRUST_SPEC = {
   ],
   "word": "路",
   "layout": "c",
-  "accent": "#FF8A5C",
-  "accent2": "#A6E05C",
+  "accent": "#F5B544",
+  "accent2": "#B6E36B",
   "sides": [
    "最难的路",
    "更稳固"
@@ -978,8 +978,8 @@ window.TRUST_SPEC = {
   ],
   "word": "和",
   "layout": "r",
-  "accent": "#FF8A5C",
-  "accent2": "#A6E05C"
+  "accent": "#F5B544",
+  "accent2": "#B6E36B"
  },
  "p43": {
   "id": "p43",
@@ -997,7 +997,7 @@ window.TRUST_SPEC = {
    "支撑 / 坚定"
   ],
   "layout": "c",
-  "accent": "#FF8A5C",
-  "accent2": "#A6E05C"
+  "accent": "#F5B544",
+  "accent2": "#B6E36B"
  }
 };

@@ -64,10 +64,10 @@
       const t = Math.max(0, lt);
       const p = eo(t / 0.62);
       head.style.clipPath = `inset(0 ${(100 - 100 * p).toFixed(2)}% 0 0)`;
-      note.style.opacity = String(0.95 * eo((t - P.c(1)) / 0.55));
+      note.style.opacity = String(1 * eo((t - P.c(1)) / 0.55));
       labels.forEach((el, i) => {
         const q = eo((t - P.c(2) - i * 0.12) / 0.45);
-        el.style.opacity = String(q * 0.65);
+        el.style.opacity = String(q);
         el.style.transform = `translateY(${((1 - q) * 10).toFixed(1)}px)`;
       });
       const cc = rootEl.querySelector('#chapcard');
