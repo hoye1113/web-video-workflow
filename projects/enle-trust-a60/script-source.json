@@ -1,0 +1,20 @@
+{
+ "title": "恩乐 · 信任碎了，怎么修（A60）",
+ "gap": 0.8,
+ "voice": {
+  "speaker": "zh-CN-XiaoxiaoNeural",
+  "provider": "edge"
+ },
+ "note": "口播稿：一条 cue ≤12 字且第 12 字前要有标点（不然字幕切开词）；一页 4-8 条 = 10-15 秒。改完跑 tools/check_cues.py（目标 0 条硬切）→ tools/make_script_js.py --from-source → tools/make_voice.py",
+ "pages": [
+  {
+   "id": "p01",
+   "section": "钩子",
+   "title": "（一句话论点）",
+   "cues": [
+    "第一句（12 字以内，",
+    "第二句。"
+   ]
+  }
+ ]
+}

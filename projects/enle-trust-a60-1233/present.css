@@ -1,0 +1,84 @@
+﻿.pres{position:absolute;inset:0;background:#0A0C10;color:#F2F4F7;font-family:var(--sans);overflow:hidden}
+.pres .bg-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:90px 90px;opacity:.55;z-index:0}
+.pres .frame{position:absolute;left:28px;right:28px;top:28px;bottom:28px;border:1px solid rgba(255,255,255,.13);z-index:1}
+.pres .frame::before,.pres .frame::after{content:"";position:absolute;width:18px;height:18px;border:2px solid var(--red)}
+.pres .frame::before{left:-2px;top:-2px;border-right:0;border-bottom:0}
+.pres .frame::after{right:-2px;bottom:-2px;border-left:0;border-top:0}
+.pres .topline,.pres .footline{position:absolute;left:64px;right:64px;display:flex;justify-content:space-between;font-family:var(--mono);font-size:16px;letter-spacing:.13em;color:#98A2B3;z-index:4}
+.pres .topline{top:46px}
+.pres .footline{bottom:44px}
+.pres .chaprail{position:absolute;left:64px;right:64px;top:80px;display:flex;gap:8px;z-index:4}
+.pres .chaprail i{flex:1;height:2px;background:rgba(255,255,255,.13)}
+.pres .chaprail i.on{background:var(--red);box-shadow:0 0 12px var(--red)}
+.pres .vlabel{position:absolute;left:22px;top:50%;transform:translateY(-50%) rotate(-90deg);transform-origin:left center;font-family:var(--mono);font-size:15px;letter-spacing:.3em;color:#98A2B3;z-index:4}
+.pres .ghostpage{position:absolute;right:16px;bottom:-30px;font-size:420px;font-weight:900;line-height:.7;letter-spacing:-.09em;color:var(--red);opacity:.03;z-index:0;user-select:none}
+.pres .build{opacity:0;will-change:opacity,transform}
+.pres .draw{fill:none;stroke:var(--red);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.pres .thin{stroke-width:1.4;opacity:.55}
+.pres .bone{stroke:#F2ECE1;opacity:.35}
+.pres .accent{color:var(--red)}
+.pres .kicker{font-family:var(--mono);font-size:22px;letter-spacing:.2em;color:var(--red);margin-bottom:16px}
+.pres h1{font-size:96px;line-height:1.04;letter-spacing:-.055em;font-weight:900;margin:0}
+.pres h1 span{display:block}
+.pres .title{position:absolute;top:150px;width:860px;z-index:3}
+.pres.lay-l .title{left:90px;right:auto;text-align:left}
+.pres.lay-r .title{right:90px;left:auto;text-align:right}
+.pres .artslot{position:absolute;top:180px;width:900px;height:760px;z-index:1}
+.pres.lay-l .artslot{right:40px;left:auto}
+.pres.lay-r .artslot{left:40px;right:auto}
+.pres .art{width:100%;height:100%;overflow:visible}
+.pres .art .draw{stroke:var(--red)}
+.pres .art .thin{stroke-width:1.4;opacity:.55}
+.pres .art .bone{stroke:#F2ECE1;opacity:.35}
+.pres .art .accent{stroke:var(--accent2)}
+.pres .art .fillR{fill:var(--red);stroke:none}
+.pres .art .art-text{display:none}
+.pres .art .art-dot{fill:var(--red);opacity:0}
+.pres .support{position:absolute;top:540px;width:700px;z-index:3}
+.pres.lay-l .support{left:90px;right:auto;text-align:left}
+.pres.lay-r .support{right:90px;left:auto;text-align:right}
+.pres .conclusion{position:absolute;bottom:140px;width:700px;font-size:40px;line-height:1.45;color:#C7CDD6;border-left:3px solid var(--red);padding-left:20px;z-index:4}
+.pres.lay-l .conclusion{left:90px;right:auto}
+.pres.lay-r .conclusion{right:90px;left:auto;border-left:0;border-right:3px solid var(--red);padding-left:0;padding-right:20px;text-align:right}
+.pres .support .shead{font-family:var(--mono);font-size:13px;letter-spacing:.18em;color:#98A2B3;margin-bottom:14px}
+.pres .timeline{display:flex;align-items:center;gap:12px;font-family:var(--mono);font-size:22px;color:#C7CDD6;flex-wrap:wrap}
+.pres .timeline i{font-style:normal;color:var(--red)}
+.pres .audit .ar{display:flex;align-items:center;gap:14px;height:62px;border-bottom:1px solid rgba(255,255,255,.12);font-size:24px;color:#C7CDD6}
+.pres .audit .ar b{font-family:var(--mono);font-size:13px;color:var(--red);width:30px}
+.pres .audit .ar em{margin-left:auto;font-style:normal;font-family:var(--mono);font-size:24px;color:var(--red)}
+.pres .chain{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pres .chain span{padding:12px 18px;border:1px solid rgba(255,255,255,.2);font-size:22px;color:#C7CDD6}
+.pres .chain i{font-style:normal;color:var(--red);font-size:22px}
+.pres .steps div{display:flex;align-items:center;gap:16px;height:62px;border-bottom:1px solid rgba(255,255,255,.12);font-size:24px;color:#C7CDD6}
+.pres .steps b{font-family:var(--mono);font-size:13px;color:var(--red);width:30px}
+.pres .meter{display:flex;align-items:center;gap:14px;font-family:var(--mono);font-size:16px;color:#98A2B3}
+.pres .meter .bar{flex:1;height:8px;background:rgba(255,255,255,.12);position:relative}
+.pres .meter .bar i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--red)}
+.pres .meter b{color:var(--red);font-size:18px}
+.pres .datacol div{display:flex;align-items:center;justify-content:space-between;height:62px;border-bottom:1px solid rgba(255,255,255,.12);font-size:22px;color:#C7CDD6}
+.pres .datacol b{color:#F2F4F7}
+.pres .datacol em{font-style:normal;font-family:var(--mono);font-size:20px;color:var(--red)}
+.pres .tagrow{display:flex;gap:10px;flex-wrap:wrap}
+.pres .tagrow span{padding:10px 16px;border:1px solid rgba(255,255,255,.18);font-family:var(--mono);font-size:16px;color:#C7CDD6}
+.pres .tagrow span:nth-child(2){border-color:var(--red);color:var(--red)}
+
+
+/* 全页小字统一放大 + 提清晰 */
+.pres .support{width:820px;top:520px}
+.pres .support .shead{font-size:18px;font-weight:600;color:#C7CDD6;letter-spacing:.16em;margin-bottom:16px}
+.pres .timeline{font-size:30px;gap:16px}
+.pres .timeline i{font-size:30px}
+.pres .audit .ar{height:76px;font-size:30px}
+.pres .audit .ar b{font-size:16px;width:36px}
+.pres .audit .ar em{font-size:30px}
+.pres .chain span{font-size:26px;padding:14px 20px}
+.pres .chain i{font-size:28px}
+.pres .steps div{height:76px;font-size:30px}
+.pres .steps b{font-size:16px;width:36px}
+.pres .meter{font-size:20px}
+.pres .meter .bar{height:10px}
+.pres .meter b{font-size:22px}
+.pres .datacol div{height:76px;font-size:30px}
+.pres .datacol em{font-size:28px}
+.pres .tagrow span{font-size:22px;padding:12px 18px}
+
