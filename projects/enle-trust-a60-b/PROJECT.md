@@ -1,4 +1,4 @@
-# 项目名：你越晚回，他越想逃 · 荧光紫 B（12.41）
+# 项目名：你越想挽回，他越想逃 · 荧光紫 B（12.41）
 
 | 项 | 值 |
 |---|---|
@@ -6,10 +6,10 @@
 | 客户 / 归属 | 恩乐项目 |
 | 目录 | `projects/enle-trust-a60-b/` |
 | 源音频 | `E:\恩乐\恩乐恋爱素材\12.41.mp4`（461.6s / 7:41.6） |
-| 成片 | `out/enle-trust-a60-b-无字幕.mp4`（294.3MB / 07:42.6） |
+| 成片 | `out/enle-trust-a60-b-无字幕.mp4`（294.1MB / 07:42.6） |
 | 规格 | 1920×1080 / 60fps / H.264 / AAC 48k |
 | 页数 | 44 页 / 243 cue / 2312 字 |
-| 码率 / 响度 | 实测约 5.34Mbps；-16.5 LUFS / -1.3 dBTP |
+| 码率 / 响度 | 实测约 5.33Mbps；-16.5 LUFS / -1.3 dBTP |
 | 视觉 | 荧光紫背景；主图 `d01`–`d45` 新库，按页选 44 个；6 类新组件 tension / ripple / stairs / braid / chips / slider |
 | 对时 | 标题在页首；三个标签 / 结论按 `timing-map.js` 的语义 cue 出现 |
 | 渲染 | `.\render-2w.cmd`（2 workers / 60fps / JPEG 98） |
@@ -33,3 +33,4 @@
 cd projects/enle-trust-a60-b
 .\render-2w.cmd
 ```
+

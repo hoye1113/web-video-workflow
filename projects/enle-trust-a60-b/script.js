@@ -1,8 +1,8 @@
-/* enle-trust-a60-b · 由 tools/audio_film.py 从用户音频生成（不要手改） */
+﻿/* enle-trust-a60-b · 由 tools/audio_film.py 从用户音频生成（不要手改） */
 (function (root) {
   const META = {
     style: "signal-demo",
-    title: "你越晚回，他越想逃（荧光紫）",
+    title: "你越想挽回，他越想逃（荧光紫）",
     name: "enle-trust-a60-b",
     gap: 0,
     pageMotion: false,
@@ -347,3 +347,4 @@
   ];
   root.SCRIPT = { META, PAGES };
 })(typeof window !== 'undefined' ? window : globalThis);
+

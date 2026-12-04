@@ -2,7 +2,7 @@
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
   const eo = (x) => 1 - Math.pow(1 - Math.min(1, Math.max(0, x)), 3);
   const PRESENT = {};
-  const SUPPORTS = ['tension', 'ripple', 'stairs', 'braid', 'chips', 'slider'];
+  const SUPPORTS = ['tension', 'stairs', 'braid', 'chips', 'slider'];
 
   function parseLabels(spec) {
     return (spec.labels || []).map((s) => {
@@ -121,3 +121,4 @@
   };
   root.PRESENT = PRESENT;
 })(window);
+

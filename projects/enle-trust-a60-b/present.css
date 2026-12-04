@@ -349,3 +349,6 @@
 /* 组件内 SVG 也复用粗线/细线，不允许默认黑填充 */
 .pres .thick{fill:none;stroke:var(--red);stroke-width:12;stroke-linecap:round;stroke-linejoin:round}
 .pres .line{fill:none;stroke:var(--red);stroke-width:3;stroke-linejoin:round}
+
+/* 12.41 修正：主图不再出现“圆/环 + 中心点”的性暗示读法 */
+.pres .art .art-dot{display:none !important}
