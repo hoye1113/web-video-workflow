@@ -274,3 +274,78 @@
 .pres .fan .f3{left:560px;top:70px;transform:rotate(6deg)}
 .pres .matrix .mc.empty{align-items:center;justify-content:center;border-style:dashed;opacity:.55}
 .pres .matrix .mc.empty b{font-size:26px;color:var(--red)}
+
+/* ── 12.41 辅助组件：tension / ripple / stairs / braid / chips / slider ── */
+.pres .tension{position:relative;height:280px;padding:0 8px}
+.pres .tension .rail{position:absolute;top:0;bottom:0;width:1px;background:rgba(226,190,255,.28)}
+.pres .tension .rail.l{left:10px}
+.pres .tension .rail.r{right:10px}
+.pres .tension .trow{
+  position:relative;width:76%;height:70px;margin:0 auto 12px;display:flex;align-items:center;gap:14px;
+  padding:0 18px;border:1px solid rgba(226,190,255,.22);background:rgba(24,0,38,.28)
+}
+.pres .tension .trow::before,.pres .tension .trow::after{content:"";position:absolute;top:50%;width:12%;border-top:1px dashed rgba(226,190,255,.35)}
+.pres .tension .trow::before{right:100%}
+.pres .tension .trow::after{left:100%}
+.pres .tension .trow b{font-family:var(--mono);font-size:14px;color:var(--red);width:30px}
+.pres .tension .trow span{font-size:26px;color:#FBF7FF}
+.pres .tension .trow em{margin-left:auto;font-style:normal;font-family:var(--mono);font-size:19px;color:var(--red)}
+
+.pres .ripple{position:relative;height:280px}
+.pres .ripple .rp{position:absolute;left:50%;top:50%;border:1px dashed rgba(226,190,255,.30);border-radius:50%;transform:translate(-50%,-50%)}
+.pres .ripple .p1{width:120px;height:120px}
+.pres .ripple .p2{width:200px;height:200px}
+.pres .ripple .p3{width:280px;height:280px}
+.pres .ripple .rcore{position:absolute;left:50%;top:50%;width:14px;height:14px;border-radius:50%;background:var(--red);box-shadow:0 0 22px var(--red);transform:translate(-50%,-50%)}
+.pres .ripple .rlab{position:absolute;width:230px}
+.pres .ripple .r1{left:0;top:4px}
+.pres .ripple .r2{right:0;top:4px;text-align:right}
+.pres .ripple .r3{left:50%;bottom:0;width:300px;transform:translateX(-50%);text-align:center}
+.pres .ripple .rlab b{font-family:var(--mono);font-size:14px;color:var(--red)}
+.pres .ripple .rlab span{display:block;font-size:25px;color:#FBF7FF;margin-top:3px}
+.pres .ripple .rlab em{display:block;font-style:normal;font-family:var(--mono);font-size:18px;color:#BFA6D8;margin-top:2px}
+
+.pres .stairs{position:relative;height:280px;padding-top:2px}
+.pres .stairs .sline{position:absolute;left:8%;top:40px;width:84%;height:1px;background:rgba(226,190,255,.25);transform:rotate(13deg);transform-origin:left}
+.pres .stairs .st{position:absolute;width:64%;height:64px;display:flex;align-items:center;gap:12px;padding:0 16px;border:1px solid rgba(226,190,255,.22);background:rgba(24,0,38,.30)}
+.pres .stairs .s1{left:0;top:0}
+.pres .stairs .s2{left:17%;top:88px}
+.pres .stairs .s3{left:34%;top:176px}
+.pres .stairs .st b{font-family:var(--mono);font-size:14px;color:var(--red);width:30px}
+.pres .stairs .st span{font-size:25px;color:#FBF7FF}
+.pres .stairs .st em{margin-left:auto;font-style:normal;font-family:var(--mono);font-size:18px;color:var(--red)}
+
+.pres .braid{position:relative;height:280px}
+.pres .braid .bwave{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible}
+.pres .braid .bl{position:absolute;width:230px;padding:10px 14px;border:1px solid rgba(226,190,255,.24);background:rgba(24,0,38,.62)}
+.pres .braid .b1{left:0;top:14px}
+.pres .braid .b2{left:295px;top:104px}
+.pres .braid .b3{right:0;top:194px;text-align:right}
+.pres .braid .bl b{font-family:var(--mono);font-size:14px;color:var(--red)}
+.pres .braid .bl span{display:block;font-size:24px;color:#FBF7FF;margin-top:2px}
+.pres .braid .bl em{display:block;font-style:normal;font-family:var(--mono);font-size:17px;color:#BFA6D8;margin-top:2px}
+
+.pres .chips{position:relative;height:260px}
+.pres .chips .chip{position:absolute;display:flex;align-items:center;gap:12px;padding:12px 22px;border:1px solid rgba(226,190,255,.26);border-radius:999px;background:rgba(24,0,38,.42)}
+.pres .chips .q1{left:0;top:10px}
+.pres .chips .q2{left:170px;top:96px}
+.pres .chips .q3{left:340px;top:182px}
+.pres .chips .chip b{font-family:var(--mono);font-size:14px;color:var(--red)}
+.pres .chips .chip span{font-size:25px;color:#FBF7FF}
+.pres .chips .chip em{font-style:normal;font-family:var(--mono);font-size:18px;color:var(--red)}
+
+.pres .slider{position:relative;height:280px;padding-left:96px}
+.pres .slider .track{position:absolute;left:60px;top:6px;bottom:6px;width:2px;background:rgba(226,190,255,.25)}
+.pres .slider .tfill{position:absolute;left:60px;top:6px;width:2px;height:62%;background:var(--red);box-shadow:0 0 16px var(--red)}
+.pres .slider .tk{position:absolute;left:96px;width:660px;display:flex;align-items:center;gap:14px;padding:10px 14px;border:1px solid rgba(226,190,255,.20);background:rgba(24,0,38,.28)}
+.pres .slider .k1{top:4px}
+.pres .slider .k2{top:94px}
+.pres .slider .k3{top:184px}
+.pres .slider .tk::before{content:"";position:absolute;left:-42px;top:50%;width:14px;height:14px;border-radius:50%;background:var(--red);box-shadow:0 0 16px var(--red);transform:translateY(-50%)}
+.pres .slider .tk b{font-family:var(--mono);font-size:14px;color:var(--red);width:30px}
+.pres .slider .tk span{font-size:25px;color:#FBF7FF}
+.pres .slider .tk em{margin-left:auto;font-style:normal;font-family:var(--mono);font-size:18px;color:var(--red)}
+
+/* 组件内 SVG 也复用粗线/细线，不允许默认黑填充 */
+.pres .thick{fill:none;stroke:var(--red);stroke-width:12;stroke-linecap:round;stroke-linejoin:round}
+.pres .line{fill:none;stroke:var(--red);stroke-width:3;stroke-linejoin:round}

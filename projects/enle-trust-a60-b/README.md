@@ -4,12 +4,12 @@
 
 ## 当前成片（2026-12-04）
 
-- 源音频：`E:\恩乐\恩乐恋爱素材\12.4.mp4`（379.4s / 6:19.4）
-- 35 页 / 186 cue / 1885 字；原声时间轴
-- 视觉：荧光紫背景 + 霓虹紫光；主图形 c01–c40，新 7 类组件 ribbon / orbit / columns / fan / zigzag / matrix / gauge
+- 源音频：`E:\恩乐\恩乐恋爱素材\12.41.mp4`（461.6s / 7:41.6）
+- 44 页 / 243 cue / 2312 字；原声时间轴
+- 视觉：荧光紫背景 + 霓虹紫光；主图形 d01–d45，新 6 类组件 tension / ripple / stairs / braid / chips / slider
 - 对时：标题页首，标签与结论按 `timing-map.js` 的语义 cue 出现；不烧字幕
 - 成片：`out/enle-trust-a60-b-无字幕.mp4`
-- 12.3 成片归档：`out/archive/enle-trust-a60-b-12.3-无字幕.mp4`
+- 12.3 / 12.4 成片归档在 `out/archive/`
 - 工程说明：`PROJECT.md`
 
 ## 共享 / 独立
