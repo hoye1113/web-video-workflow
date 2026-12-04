@@ -5,6 +5,8 @@
     title: "分开后才懂：推开你的人，早就痛过了（荧光紫）",
     name: "enle-trust-a60-b",
     gap: 0,
+    pageMotion: false,
+    fadeDelay: 0.02,
     voice: { speaker: 'audio', provider: 'audio' },
     vlabel: "NEON VIOLET / LET GO / 2026",
     foot: "RELATIONSHIP SIGNAL / LET GO",
