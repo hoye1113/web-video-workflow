@@ -9,7 +9,7 @@ window.TRUST_AT = {
    0,
    1
   ],
-  "conclusion": 2
+  "conclusion": 3
  },
  "p02": {
   "title": [
@@ -17,11 +17,11 @@ window.TRUST_AT = {
    0
   ],
   "labels": [
+   0,
    1,
-   3,
-   4
+   2
   ],
-  "conclusion": 4
+  "conclusion": 1
  },
  "p03": {
   "title": [
@@ -30,8 +30,8 @@ window.TRUST_AT = {
   ],
   "labels": [
    0,
-   1,
-   3
+   0,
+   1
   ],
   "conclusion": 3
  },
@@ -42,7 +42,7 @@ window.TRUST_AT = {
   ],
   "labels": [
    0,
-   1,
+   0,
    3
   ],
   "conclusion": 3
@@ -53,11 +53,11 @@ window.TRUST_AT = {
    0
   ],
   "labels": [
-   1,
-   1,
-   4
+   2,
+   3,
+   3
   ],
-  "conclusion": 4
+  "conclusion": 3
  },
  "p06": {
   "title": [
@@ -65,11 +65,11 @@ window.TRUST_AT = {
    0
   ],
   "labels": [
-   0,
-   1,
-   2
+   2,
+   4,
+   5
   ],
-  "conclusion": 2
+  "conclusion": 4
  },
  "p07": {
   "title": [
@@ -79,9 +79,9 @@ window.TRUST_AT = {
   "labels": [
    1,
    2,
-   4
+   3
   ],
-  "conclusion": 5
+  "conclusion": 3
  },
  "p08": {
   "title": [
@@ -90,10 +90,10 @@ window.TRUST_AT = {
   ],
   "labels": [
    0,
-   2,
-   3
+   0,
+   2
   ],
-  "conclusion": 4
+  "conclusion": 2
  },
  "p09": {
   "title": [
@@ -105,7 +105,7 @@ window.TRUST_AT = {
    1,
    2
   ],
-  "conclusion": 5
+  "conclusion": 2
  },
  "p10": {
   "title": [
@@ -113,11 +113,11 @@ window.TRUST_AT = {
    0
   ],
   "labels": [
-   0,
+   1,
    3,
    4
   ],
-  "conclusion": 5
+  "conclusion": 3
  },
  "p11": {
   "title": [
@@ -125,11 +125,11 @@ window.TRUST_AT = {
    0
   ],
   "labels": [
-   2,
-   6,
-   6
+   0,
+   1,
+   3
   ],
-  "conclusion": 6
+  "conclusion": 3
  },
  "p12": {
   "title": [
@@ -137,11 +137,11 @@ window.TRUST_AT = {
    0
   ],
   "labels": [
+   0,
    1,
-   2,
-   3
+   2
   ],
-  "conclusion": 4
+  "conclusion": 2
  },
  "p13": {
   "title": [
@@ -150,10 +150,10 @@ window.TRUST_AT = {
   ],
   "labels": [
    0,
-   2,
+   3,
    3
   ],
-  "conclusion": 2
+  "conclusion": 3
  },
  "p14": {
   "title": [
@@ -162,10 +162,10 @@ window.TRUST_AT = {
   ],
   "labels": [
    0,
-   2,
-   3
+   0,
+   0
   ],
-  "conclusion": 3
+  "conclusion": 1
  },
  "p15": {
   "title": [
@@ -175,9 +175,9 @@ window.TRUST_AT = {
   "labels": [
    0,
    2,
-   4
+   3
   ],
-  "conclusion": 4
+  "conclusion": 3
  },
  "p16": {
   "title": [
@@ -185,11 +185,11 @@ window.TRUST_AT = {
    0
   ],
   "labels": [
+   0,
    1,
-   2,
-   5
+   2
   ],
-  "conclusion": 5
+  "conclusion": 3
  },
  "p17": {
   "title": [
@@ -197,11 +197,11 @@ window.TRUST_AT = {
    0
   ],
   "labels": [
-   1,
-   3,
-   5
+   0,
+   0,
+   2
   ],
-  "conclusion": 3
+  "conclusion": 2
  },
  "p18": {
   "title": [
@@ -211,7 +211,7 @@ window.TRUST_AT = {
   "labels": [
    0,
    1,
-   3
+   2
   ],
   "conclusion": 3
  },
@@ -222,7 +222,7 @@ window.TRUST_AT = {
   ],
   "labels": [
    2,
-   3,
+   4,
    4
   ],
   "conclusion": 4
@@ -233,11 +233,11 @@ window.TRUST_AT = {
    0
   ],
   "labels": [
+   0,
    1,
-   2,
-   4
+   1
   ],
-  "conclusion": 4
+  "conclusion": 1
  },
  "p21": {
   "title": [
@@ -245,11 +245,11 @@ window.TRUST_AT = {
    0
   ],
   "labels": [
-   3,
-   5,
-   5
+   2,
+   4,
+   4
   ],
-  "conclusion": 5
+  "conclusion": 4
  },
  "p22": {
   "title": [
@@ -258,7 +258,7 @@ window.TRUST_AT = {
   ],
   "labels": [
    1,
-   4,
+   5,
    5
   ],
   "conclusion": 5
@@ -271,9 +271,9 @@ window.TRUST_AT = {
   "labels": [
    0,
    1,
-   6
+   1
   ],
-  "conclusion": 6
+  "conclusion": 3
  },
  "p24": {
   "title": [
@@ -281,11 +281,11 @@ window.TRUST_AT = {
    0
   ],
   "labels": [
-   3,
-   3,
+   2,
+   4,
    5
   ],
-  "conclusion": 6
+  "conclusion": 5
  },
  "p25": {
   "title": [
@@ -294,12 +294,36 @@ window.TRUST_AT = {
   ],
   "labels": [
    0,
-   0,
+   1,
    2
+  ],
+  "conclusion": 1
+ },
+ "p26": {
+  "title": [
+   0,
+   0
+  ],
+  "labels": [
+   0,
+   2,
+   3
+  ],
+  "conclusion": 2
+ },
+ "p27": {
+  "title": [
+   0,
+   0
+  ],
+  "labels": [
+   0,
+   1,
+   4
   ],
   "conclusion": 4
  },
- "p26": {
+ "p28": {
   "title": [
    0,
    0
@@ -311,41 +335,17 @@ window.TRUST_AT = {
   ],
   "conclusion": 4
  },
- "p27": {
-  "title": [
-   0,
-   0
-  ],
-  "labels": [
-   1,
-   5,
-   6
-  ],
-  "conclusion": 6
- },
- "p28": {
-  "title": [
-   0,
-   0
-  ],
-  "labels": [
-   1,
-   2,
-   3
-  ],
-  "conclusion": 3
- },
  "p29": {
   "title": [
    0,
    0
   ],
   "labels": [
-   0,
-   1,
-   1
+   3,
+   3,
+   3
   ],
-  "conclusion": 3
+  "conclusion": 4
  },
  "p30": {
   "title": [
@@ -353,11 +353,11 @@ window.TRUST_AT = {
    0
   ],
   "labels": [
-   3,
-   3,
-   5
+   0,
+   2,
+   3
   ],
-  "conclusion": 5
+  "conclusion": 3
  },
  "p31": {
   "title": [
@@ -365,11 +365,11 @@ window.TRUST_AT = {
    0
   ],
   "labels": [
-   1,
+   4,
    5,
    5
   ],
-  "conclusion": 5
+  "conclusion": 4
  },
  "p32": {
   "title": [
@@ -377,11 +377,11 @@ window.TRUST_AT = {
    0
   ],
   "labels": [
+   0,
    1,
-   2,
-   3
+   2
   ],
-  "conclusion": 3
+  "conclusion": 4
  },
  "p33": {
   "title": [
@@ -390,10 +390,10 @@ window.TRUST_AT = {
   ],
   "labels": [
    0,
-   2,
-   5
+   1,
+   3
   ],
-  "conclusion": 5
+  "conclusion": 4
  },
  "p34": {
   "title": [
@@ -401,11 +401,11 @@ window.TRUST_AT = {
    0
   ],
   "labels": [
-   4,
-   5,
-   6
+   0,
+   0,
+   1
   ],
-  "conclusion": 6
+  "conclusion": 1
  },
  "p35": {
   "title": [
@@ -417,126 +417,6 @@ window.TRUST_AT = {
    2,
    3
   ],
-  "conclusion": 4
- },
- "p36": {
-  "title": [
-   0,
-   0
-  ],
-  "labels": [
-   0,
-   0,
-   3
-  ],
   "conclusion": 3
- },
- "p37": {
-  "title": [
-   0,
-   0
-  ],
-  "labels": [
-   1,
-   2,
-   2
-  ],
-  "conclusion": 2
- },
- "p38": {
-  "title": [
-   0,
-   0
-  ],
-  "labels": [
-   2,
-   4,
-   5
-  ],
-  "conclusion": 4
- },
- "p39": {
-  "title": [
-   0,
-   0
-  ],
-  "labels": [
-   1,
-   2,
-   3
-  ],
-  "conclusion": 3
- },
- "p40": {
-  "title": [
-   0,
-   0
-  ],
-  "labels": [
-   0,
-   0,
-   2
-  ],
-  "conclusion": 3
- },
- "p41": {
-  "title": [
-   0,
-   0
-  ],
-  "labels": [
-   0,
-   0,
-   1
-  ],
-  "conclusion": 2
- },
- "p42": {
-  "title": [
-   0,
-   0
-  ],
-  "labels": [
-   0,
-   3,
-   6
-  ],
-  "conclusion": 6
- },
- "p43": {
-  "title": [
-   0,
-   0
-  ],
-  "labels": [
-   0,
-   1,
-   6
-  ],
-  "conclusion": 6
- },
- "p44": {
-  "title": [
-   0,
-   0
-  ],
-  "labels": [
-   2,
-   3,
-   6
-  ],
-  "conclusion": 6
- },
- "p45": {
-  "title": [
-   0,
-   0
-  ],
-  "labels": [
-   3,
-   3,
-   4
-  ],
-  "conclusion": 4
  }
 };

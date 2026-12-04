@@ -2,7 +2,7 @@
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
   const eo = (x) => 1 - Math.pow(1 - Math.min(1, Math.max(0, x)), 3);
   const PRESENT = {};
-  const SUPPORTS = ['ladder', 'split', 'pulse', 'ledger', 'stack', 'trio', 'beacon'];
+  const SUPPORTS = ['ribbon', 'orbit', 'columns', 'fan', 'zigzag', 'matrix', 'gauge'];
 
   function parseLabels(spec) {
     return (spec.labels || []).map((s) => {
@@ -17,47 +17,46 @@
     const b = l[1] || { k: '下一步', v: '' };
     const c = l[2] || { k: '现在', v: '' };
     const head = `<div class="shead build" data-at="${at[0]}">SIGNAL / ${esc(spec.chapter || '关系信号')}</div>`;
-    if (kind === 'ladder') {
-      return head + `<div class="ladder">` +
-        `<div class="lr build" data-at="${at[1]}"><i>01</i><span>${esc(a.k)}</span><em>${esc(a.v || '—')}</em></div>` +
-        `<div class="lr build" data-at="${at[2]}"><i>02</i><span>${esc(b.k)}</span><em>${esc(b.v || '—')}</em></div>` +
-        `<div class="lr build" data-at="${at[3]}"><i>03</i><span>${esc(c.k)}</span><em>${esc(c.v || '—')}</em></div></div>`;
+    const card = (cls, n, x) => `<div class="${cls} build" data-at="${at[n]}"><b>0${n}</b><span>${esc(x.k)}</span><em>${esc(x.v || '—')}</em></div>`;
+    if (kind === 'ribbon') {
+      return head + `<div class="ribbon">` + card('rb', 1, a) + card('rb', 2, b) + card('rb', 3, c) + `</div>`;
     }
-    if (kind === 'split') {
-      return head + `<div class="split">` +
-        `<div class="sp build" data-at="${at[1]}"><b>${esc(a.k)}</b><span>${esc(a.v || '—')}</span></div>` +
-        `<i class="build" data-at="${at[2]}"><em>${esc(c.k)}<b>${esc(c.v || '')}</b></em></i>` +
-        `<div class="sp build" data-at="${at[3]}"><b>${esc(b.k)}</b><span>${esc(b.v || '—')}</span></div></div>`;
+    if (kind === 'orbit') {
+      return head + `<div class="orbit"><div class="ocore"></div><i class="oring r1"></i><i class="oring r2"></i><i class="oring r3"></i>` +
+        `<div class="ol l1 build" data-at="${at[1]}"><b>01</b><span>${esc(a.k)}</span><em>${esc(a.v || '—')}</em></div>` +
+        `<div class="ol l2 build" data-at="${at[2]}"><b>02</b><span>${esc(b.k)}</span><em>${esc(b.v || '—')}</em></div>` +
+        `<div class="ol l3 build" data-at="${at[3]}"><b>03</b><span>${esc(c.k)}</span><em>${esc(c.v || '—')}</em></div></div>`;
     }
-    if (kind === 'pulse') {
-      return head + `<div class="pulse"><div class="pline"></div><div class="pnodes">` +
-        `<div class="pn build" data-at="${at[1]}"><b>01</b><span>${esc(a.k)}</span><em>${esc(a.v || '—')}</em></div>` +
-        `<div class="pn build" data-at="${at[2]}"><b>02</b><span>${esc(b.k)}</span><em>${esc(b.v || '—')}</em></div>` +
-        `<div class="pn build" data-at="${at[3]}"><b>03</b><span>${esc(c.k)}</span><em>${esc(c.v || '—')}</em></div>` +
-        `</div></div>`;
+    if (kind === 'columns') {
+      return head + `<div class="cols">` +
+        `<div class="col build" data-at="${at[1]}"><b>01</b><span>${esc(a.k)}</span><i style="height:120px"></i><em>${esc(a.v || '—')}</em></div>` +
+        `<div class="col build" data-at="${at[2]}"><b>02</b><span>${esc(b.k)}</span><i style="height:170px"></i><em>${esc(b.v || '—')}</em></div>` +
+        `<div class="col build" data-at="${at[3]}"><b>03</b><span>${esc(c.k)}</span><i style="height:220px"></i><em>${esc(c.v || '—')}</em></div>` +
+        `</div>`;
     }
-    if (kind === 'ledger') {
-      return head + `<div class="ledger">` +
-        `<div class="lg build" data-at="${at[1]}"><b>${esc(a.k)}</b><i></i><em>${esc(a.v || '—')}</em></div>` +
-        `<div class="lg build" data-at="${at[2]}"><b>${esc(b.k)}</b><i></i><em>${esc(b.v || '—')}</em></div>` +
-        `<div class="lg build" data-at="${at[3]}"><b>${esc(c.k)}</b><i></i><em>${esc(c.v || '—')}</em></div></div>`;
+    if (kind === 'fan') {
+      return head + `<div class="fan">` +
+        `<div class="fcard f1 build" data-at="${at[1]}"><b>01</b><span>${esc(a.k)}</span><em>${esc(a.v || '—')}</em></div>` +
+        `<div class="fcard f2 build" data-at="${at[2]}"><b>02</b><span>${esc(b.k)}</span><em>${esc(b.v || '—')}</em></div>` +
+        `<div class="fcard f3 build" data-at="${at[3]}"><b>03</b><span>${esc(c.k)}</span><em>${esc(c.v || '—')}</em></div></div>`;
     }
-    if (kind === 'stack') {
-      return head + `<div class="stack">` +
-        `<div class="scard build" data-at="${at[1]}"><b>01</b><span>${esc(a.k)}</span><em>${esc(a.v || '—')}</em></div>` +
-        `<div class="scard build" data-at="${at[2]}"><b>02</b><span>${esc(b.k)}</span><em>${esc(b.v || '—')}</em></div>` +
-        `<div class="scard build" data-at="${at[3]}"><b>03</b><span>${esc(c.k)}</span><em>${esc(c.v || '—')}</em></div></div>`;
+    if (kind === 'zigzag') {
+      return head + `<div class="zig">` +
+        `<div class="zr z1 build" data-at="${at[1]}"><b>01</b><span>${esc(a.k)}</span><em>${esc(a.v || '—')}</em></div>` +
+        `<div class="zr z2 build" data-at="${at[2]}"><b>02</b><span>${esc(b.k)}</span><em>${esc(b.v || '—')}</em></div>` +
+        `<div class="zr z3 build" data-at="${at[3]}"><b>03</b><span>${esc(c.k)}</span><em>${esc(c.v || '—')}</em></div></div>`;
     }
-    if (kind === 'trio') {
-      return head + `<div class="trio">` +
-        `<div class="tc build" data-at="${at[1]}"><b>01</b><span>${esc(a.k)}</span><em>${esc(a.v || '—')}</em></div>` +
-        `<div class="tc build" data-at="${at[2]}"><b>02</b><span>${esc(b.k)}</span><em>${esc(b.v || '—')}</em></div>` +
-        `<div class="tc build" data-at="${at[3]}"><b>03</b><span>${esc(c.k)}</span><em>${esc(c.v || '—')}</em></div></div>`;
+    if (kind === 'matrix') {
+      return head + `<div class="matrix">` +
+        `<div class="mc build" data-at="${at[1]}"><b>01</b><span>${esc(a.k)}</span><em>${esc(a.v || '—')}</em></div>` +
+        `<div class="mc build" data-at="${at[2]}"><b>02</b><span>${esc(b.k)}</span><em>${esc(b.v || '—')}</em></div>` +
+        `<div class="mc build" data-at="${at[3]}"><b>03</b><span>${esc(c.k)}</span><em>${esc(c.v || '—')}</em></div>` +
+        `<div class="mc empty"><b>+</b></div></div>`;
     }
-    return head + `<div class="beacon"><div class="bspine"></div>` +
-      `<div class="btag left build" data-at="${at[1]}"><b>01</b><span>${esc(a.k)}</span><em>${esc(a.v || '—')}</em></div>` +
-      `<div class="btag right build" data-at="${at[2]}"><b>02</b><span>${esc(b.k)}</span><em>${esc(b.v || '—')}</em></div>` +
-      `<div class="btag left build" data-at="${at[3]}"><b>03</b><span>${esc(c.k)}</span><em>${esc(c.v || '—')}</em></div></div>`;
+    return head + `<div class="gauge"><svg class="garc" viewBox="0 0 820 300"><path d="M90 270 A320 320 0 0 1 730 270" class="draw"/><path d="M170 270 A240 240 0 0 1 650 270" class="thin"/></svg>` +
+      `<div class="gn g1 build" data-at="${at[1]}"><b>01</b><span>${esc(a.k)}</span><em>${esc(a.v || '—')}</em></div>` +
+      `<div class="gn g2 build" data-at="${at[2]}"><b>02</b><span>${esc(b.k)}</span><em>${esc(b.v || '—')}</em></div>` +
+      `<div class="gn g3 build" data-at="${at[3]}"><b>03</b><span>${esc(c.k)}</span><em>${esc(c.v || '—')}</em></div></div>`;
   }
 
   PRESENT.render = (P, spec) => {

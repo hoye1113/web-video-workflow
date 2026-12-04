@@ -1,4 +1,4 @@
-﻿/* 荧光紫 · 恩乐 b 版（独立于 a60） */
+/* 荧光紫 · 恩乐 b 版（独立于 a60） */
 .pres{
   position:absolute;inset:0;
   background:
@@ -62,7 +62,7 @@
 .pres .art .fillR{fill:var(--red);stroke:none}
 .pres .art .art-text{display:none}
 .pres .art .art-dot{fill:var(--red);opacity:0}
-.pres .support{position:absolute;top:480px;width:820px;z-index:3}
+.pres .support{position:absolute;top:470px;width:820px;z-index:3}
 .pres.lay-l .support{left:90px;right:auto;text-align:left}
 .pres.lay-r .support{right:90px;left:auto;text-align:right}
 .pres .conclusion{
@@ -164,3 +164,113 @@
 .pres .beacon .btag b{display:block;font-family:var(--mono);font-size:13px;color:var(--red);margin-bottom:2px}
 .pres .beacon .btag span{font-size:22px;color:#E9DCF7;line-height:1.1}
 .pres .beacon .btag em{display:block;font-style:normal;font-family:var(--mono);font-size:16px;color:#BFA6D8;margin-top:2px;letter-spacing:.04em;line-height:1.1}
+
+/* ── 12.4 新辅助组件：ribbon / orbit / columns / fan / zigzag / matrix / gauge ── */
+.pres .ribbon{display:flex;flex-direction:column;gap:8px}
+.pres .ribbon .rb{
+  position:relative;display:flex;align-items:center;gap:16px;height:74px;padding:0 22px;
+  background:linear-gradient(90deg,rgba(196,77,255,.18),rgba(24,0,38,.10));
+  border-left:3px solid var(--red);
+  clip-path:polygon(0 0,calc(100% - 22px) 0,100% 50%,calc(100% - 22px) 100%,0 100%)
+}
+.pres .ribbon .rb b{font-family:var(--mono);font-size:15px;color:var(--red);width:32px}
+.pres .ribbon .rb span{font-size:28px;color:#FBF7FF}
+.pres .ribbon .rb em{margin-left:auto;font-style:normal;font-family:var(--mono);font-size:22px;color:var(--red)}
+.pres.lay-r .ribbon .rb{
+  flex-direction:row-reverse;border-left:0;border-right:3px solid var(--red);
+  clip-path:polygon(22px 0,100% 0,100% 100%,22px 100%,0 50%)
+}
+.pres.lay-r .ribbon .rb em{margin-left:0;margin-right:auto}
+
+.pres .orbit{position:relative;height:280px;margin-top:2px}
+.pres .orbit .ocore{
+  position:absolute;left:50%;top:50%;width:18px;height:18px;border-radius:50%;
+  background:var(--red);box-shadow:0 0 24px var(--red);transform:translate(-50%,-50%)
+}
+.pres .orbit .oring{
+  position:absolute;left:50%;top:50%;border:1px solid rgba(226,190,255,.22);
+  border-radius:50%;transform:translate(-50%,-50%)
+}
+.pres .orbit .r1{width:130px;height:130px}
+.pres .orbit .r2{width:200px;height:200px}
+.pres .orbit .r3{width:270px;height:270px;border-style:dashed;opacity:.7}
+.pres .orbit .ol{position:absolute;width:240px}
+.pres .orbit .l1{left:0;top:18px}
+.pres .orbit .l2{right:0;top:18px;text-align:right}
+.pres .orbit .l3{left:50%;bottom:0;width:300px;transform:translateX(-50%);text-align:center}
+.pres .orbit .ol b{font-family:var(--mono);font-size:14px;color:var(--red)}
+.pres .orbit .ol span{display:block;font-size:26px;color:#FBF7FF;margin-top:4px}
+.pres .orbit .ol em{display:block;font-style:normal;font-family:var(--mono);font-size:19px;color:#BFA6D8;margin-top:2px}
+
+.pres .cols{display:flex;gap:28px;height:280px;align-items:flex-end}
+.pres .cols .col{flex:1;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:6px}
+.pres .cols .col b{font-family:var(--mono);font-size:14px;color:var(--red)}
+.pres .cols .col span{font-size:24px;color:#FBF7FF}
+.pres .cols .col i{display:block;width:64%;background:linear-gradient(180deg,rgba(196,77,255,.55),rgba(196,77,255,.08));border-top:3px solid var(--red)}
+.pres .cols .col em{font-style:normal;font-family:var(--mono);font-size:18px;color:#BFA6D8}
+
+.pres .fan{position:relative;height:280px;margin-top:4px}
+.pres .fan .fcard{
+  position:absolute;width:300px;height:124px;padding:16px 20px;display:flex;flex-direction:column;gap:6px;
+  border:1px solid rgba(226,190,255,.25);background:rgba(24,0,38,.58);transform-origin:50% 110%
+}
+.pres .fan .f1{left:0;top:86px;transform:rotate(-8deg)}
+.pres .fan .f2{left:250px;top:38px}
+.pres .fan .f3{left:500px;top:86px;transform:rotate(8deg)}
+.pres .fan .fcard b{font-family:var(--mono);font-size:14px;color:var(--red)}
+.pres .fan .fcard span{font-size:26px;color:#FBF7FF}
+.pres .fan .fcard em{font-style:normal;font-family:var(--mono);font-size:18px;color:#BFA6D8}
+
+.pres .zig{position:relative;padding-top:4px}
+.pres .zig .zr{
+  position:relative;width:56%;min-height:74px;padding:12px 18px;margin-bottom:8px;display:flex;align-items:center;gap:12px;
+  border:1px solid rgba(226,190,255,.22);background:rgba(24,0,38,.28)
+}
+.pres .zig .z1{margin-left:0}
+.pres .zig .z2{margin-left:22%}
+.pres .zig .z3{margin-left:44%}
+.pres .zig .zr b{font-family:var(--mono);font-size:14px;color:var(--red);width:30px}
+.pres .zig .zr span{font-size:26px;color:#FBF7FF}
+.pres .zig .zr em{margin-left:auto;font-style:normal;font-family:var(--mono);font-size:18px;color:var(--red)}
+.pres.lay-r .zig .zr{flex-direction:row-reverse}
+.pres.lay-r .zig .z1{margin-left:44%}
+.pres.lay-r .zig .z2{margin-left:22%}
+.pres.lay-r .zig .z3{margin-left:0}
+.pres.lay-r .zig .zr em{margin-left:0;margin-right:auto}
+
+.pres .matrix{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pres .matrix .mc{
+  min-height:126px;padding:14px 18px;display:flex;flex-direction:column;gap:6px;
+  border:1px solid rgba(226,190,255,.22);background:rgba(24,0,38,.26)
+}
+.pres .matrix .mc.empty{border-style:dashed;opacity:.35}
+.pres .matrix .mc b{font-family:var(--mono);font-size:14px;color:var(--red)}
+.pres .matrix .mc span{font-size:25px;color:#FBF7FF}
+.pres .matrix .mc em{font-style:normal;font-family:var(--mono);font-size:18px;color:#BFA6D8}
+.pres.lay-r .matrix .mc{text-align:right}
+
+.pres .gauge{position:relative;height:280px}
+.pres .gauge .garc{position:absolute;left:0;top:0;width:100%;height:280px;overflow:visible}
+.pres .gauge .gn{position:absolute;width:230px}
+.pres .gauge .g1{left:0;bottom:0;text-align:left}
+.pres .gauge .g2{left:50%;top:0;transform:translateX(-50%);text-align:center}
+.pres .gauge .g3{right:0;bottom:0;text-align:right}
+.pres .gauge .gn b{font-family:var(--mono);font-size:14px;color:var(--red)}
+.pres .gauge .gn span{display:block;font-size:25px;color:#FBF7FF;margin-top:4px}
+.pres .gauge .gn em{display:block;font-style:normal;font-family:var(--mono);font-size:18px;color:#BFA6D8;margin-top:2px}
+
+/* 12.4 主图新语法：纸片/半调/粗带 */
+.pres .art .soft{fill:var(--red);opacity:.15;stroke:none}
+.pres .art .deep{fill:#170021;stroke:none}
+.pres .art .halo{fill:var(--accent2);opacity:.13;stroke:none}
+.pres .art .bonefill{fill:#F3E9FF;opacity:.09;stroke:none}
+.pres .art .thick{fill:none;stroke:var(--red);stroke-width:12;stroke-linecap:round;stroke-linejoin:round}
+.pres .art .line{fill:none;stroke:var(--red);stroke-width:3;stroke-linejoin:round}
+
+/* 12.4 组件微调：fan 不互相压字，matrix 第四格显式留白 */
+.pres .fan .fcard{width:260px;height:124px}
+.pres .fan .f1{left:0;top:70px;transform:rotate(-6deg)}
+.pres .fan .f2{left:280px;top:24px;transform:rotate(0)}
+.pres .fan .f3{left:560px;top:70px;transform:rotate(6deg)}
+.pres .matrix .mc.empty{align-items:center;justify-content:center;border-style:dashed;opacity:.55}
+.pres .matrix .mc.empty b{font-size:26px;color:var(--red)}

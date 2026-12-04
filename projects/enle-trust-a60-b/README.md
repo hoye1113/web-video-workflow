@@ -2,20 +2,21 @@
 
 `enle-trust-a60` 的独立副本，用于第二个会话并行渲染。
 
-## 当前成片（2026-12-03）
+## 当前成片（2026-12-04）
 
-- 源音频：`E:\恩乐\恩乐恋爱素材\12.3.mp4`（477.7s / 7:57.7）
-- 45 页 / 265 cue / 2404 字；原声时间轴
-- 视觉：荧光紫背景 + 霓虹紫光；主图形 b01–b48，新 7 类辅助组件
+- 源音频：`E:\恩乐\恩乐恋爱素材\12.4.mp4`（379.4s / 6:19.4）
+- 35 页 / 186 cue / 1885 字；原声时间轴
+- 视觉：荧光紫背景 + 霓虹紫光；主图形 c01–c40，新 7 类组件 ribbon / orbit / columns / fan / zigzag / matrix / gauge
 - 对时：标题页首，标签与结论按 `timing-map.js` 的语义 cue 出现；不烧字幕
 - 成片：`out/enle-trust-a60-b-无字幕.mp4`
+- 12.3 成片归档：`out/archive/enle-trust-a60-b-12.3-无字幕.mp4`
 - 工程说明：`PROJECT.md`
 
 ## 共享 / 独立
 
 | 资源 | 方式 |
 |---|---|
-| `audio/` | Junction → `projects/enle-trust-a60/audio`（只读共享） |
+| `audio/` | **独立目录**；12.4 的 186 个切片只写在 b |
 | `engine/` | Junction → 共享 engine（只读） |
 | `engine_modules/` | Junction → 共享 node_modules（只读） |
 | `out/` | **独立**；有自己的 `.render.lock`、`chunks`、成片 |
